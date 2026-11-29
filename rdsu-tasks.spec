@@ -1,6 +1,6 @@
 Name: rdsu-tasks
-Version: 1.0
-Release: alt1
+Version: 1.1
+Release: alt2
 Summary: Task list for shell and dialog
 License: MIT
 Group: Other
@@ -17,5 +17,8 @@ install -pDm755 %SOURCE0 %buildroot%_bindir/%name
 %_bindir/%name
 
 %changelog
+* Sun Nov 29 2026 Evgen Lushcheko <68354581+EugBoy@users.noreply.github.com> 1.1-alt2
+- Add pending task count.
+
 * Sun Nov 29 2026 Evgen Lushcheko <68354581+EugBoy@users.noreply.github.com> 1.0-alt1
 - Initial package.

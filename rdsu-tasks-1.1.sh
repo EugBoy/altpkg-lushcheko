@@ -70,5 +70,6 @@ case ${1-} in
     add) [[ $# == 2 ]] && add "$2" ;;
     done) [[ $# == 2 ]] && complete "$2" ;;
     list) [[ $# == 1 ]] && list ;;
-    *) printf 'Usage: rdsu-tasks [add TEXT|done NUMBER|list]\n' >&2; exit 2 ;;
+    count) [[ $# == 1 ]] && awk -F '\t' '$1 == 0 { n++ } END { print n + 0 }' "$data" ;;
+    *) printf 'Usage: rdsu-tasks [add TEXT|done NUMBER|list|count]\n' >&2; exit 2 ;;
 esac
