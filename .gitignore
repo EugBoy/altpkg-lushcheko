@@ -1,0 +1,6 @@
+*.rpm
+*.tar.*
+BUILD/
+BUILDROOT/
+RPMS/
+SRPMS/
