@@ -1,0 +1,40 @@
++ cat /etc/os-release
+NAME=ALT
+VERSION=11.2
+ID=altlinux
+VERSION_ID=11.2
+VERSION_CODENAME=prometheus
+PRETTY_NAME="ALT Workstation 11.2 (Prometheus)"
+ANSI_COLOR="1;33"
+CPE_NAME="cpe:/o:alt:workstation:11.2"
+BUILD_ID="Workstation 11.2"
+HOME_URL="https://basealt.ru/"
+BUG_REPORT_URL="https://bugs.altlinux.org/"
+DOCUMENTATION_URL="https://docs.altlinux.org/"
+SUPPORT_URL="https://support.basealt.ru/"
+VARIANT="Workstation"
+VARIANT_ID=workstation
+LOGO=alt-distro-logo
+ALT_BRANCH_ID=p11
++ uname -m
+x86_64
++ df -h /
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/sda2        22G   14G  6.9G  68% /
++ id
+uid=1000(user) gid=1000(user) groups=1000(user),10(wheel),14(uucp),19(proc),22(cdrom),36(vmusers),71(floppy),80(cdwriter),81(audio),83(radio),100(users),949(usershares),958(vboxsf),959(vboxadd),962(xgrp),963(scanner),971(fuse),980(camera),995(video)
++ systemctl is-enabled hasher-privd
+enabled
++ systemctl is-active hasher-privd
+active
++ rpm -q git-core rpm-build rpmdevtools hasher hasher-priv gcc make tree libpng16 libpng-devel
+git-core-2.50.1-alt1.x86_64
+rpm-build-4.0.4.212-alt1.x86_64
+rpmdevtools-9.6-alt2.noarch
+hasher-1.7.7-alt1.noarch
+hasher-priv-2.0.14-alt1.x86_64
+gcc-13-alt1.x86_64
+make-4.4.0-alt2.x86_64
+tree-2.1.1-alt2.x86_64
+libpng16-1.6.56-alt0.p11.1.x86_64
+libpng-devel-1.6.56-alt0.p11.1.x86_64

@@ -1,0 +1,7 @@
+PASS Host tools and repositories
+PASS PNG runtime and development packages
+PASS Hasher roles and build tree
+PASS Empty package and source RPM
+PASS Script package, installation and removal
+PASS Rebuild and package comparison
+PASS=6 FAIL=0

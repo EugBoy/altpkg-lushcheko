@@ -1,0 +1,15 @@
++ rpm -qpl /home/user/rdsu/packages/lushcheko-lab01-1.0-alt1.noarch.rpm
+/usr/bin/lushcheko-lab01
++ rpm -qp --requires /home/user/rdsu/packages/lushcheko-lab01-1.0-alt1.noarch.rpm
+/bin/sh
+rpmlib(PayloadIsLzma)
++ rpm -qp --provides /home/user/rdsu/packages/lushcheko-lab01-1.0-alt1.noarch.rpm
+lushcheko-lab01 = 1.0-alt1
++ hsh-run --workdir=/home/user/rdsu/hasher --rooter -- rpm -i /usr/src/RPM/RPMS/noarch/lushcheko-lab01-1.0-alt1.noarch.rpm
+<13>Nov 29 13:48:21 rpm: lushcheko-lab01-1.0-alt1 1795960099 installed
++ hsh-run --workdir=/home/user/rdsu/hasher --builder -- /bin/sh -c lushcheko-lab01
++ diff -u lab01/check/expected.txt lab01/logs/script-actual.txt
++ hsh-run --workdir=/home/user/rdsu/hasher --rooter -- rpm -e lushcheko-lab01
+<13>Nov 29 13:48:21 rpm: lushcheko-lab01-1.0-alt1 1795960099 removed
++ hsh-run --workdir=/home/user/rdsu/hasher --builder -- /bin/sh -c lushcheko-lab01
+/bin/sh: line 1: lushcheko-lab01: command not found

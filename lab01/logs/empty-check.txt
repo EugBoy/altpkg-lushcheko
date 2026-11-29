@@ -1,0 +1,27 @@
++ rpm -qpi /home/user/rdsu/packages/lushcheko-empty-1.0-alt1.noarch.rpm
+Name        : lushcheko-empty
+Version     : 1.0
+Release     : alt1
+Architecture: noarch
+Install Date: (not installed)
+Group       : Other
+Size        : 0
+License     : MIT
+Signature   : (none)
+Source RPM  : lushcheko-empty-1.0-alt1.src.rpm
+Build Date  : Sun Nov 29 16:48:16 2026
+Build Host  : user.hasher.altlinux.org
+Relocations : (not relocatable)
+Packager    : Evgen Lushcheko <68354581+EugBoy@users.noreply.github.com>
+Vendor      : ALT Linux Team
+Summary     : Empty RPM package for Lab 1
+Description :
+A demonstration package without payload files.
++ rpm -qpl /home/user/rdsu/packages/lushcheko-empty-1.0-alt1.noarch.rpm
+(contains no files)
++ hsh-run --workdir=/home/user/rdsu/hasher --rooter -- rpm -i /usr/src/RPM/RPMS/noarch/lushcheko-empty-1.0-alt1.noarch.rpm
+<13>Nov 29 13:48:20 rpm: lushcheko-empty-1.0-alt1 1795960096 installed
++ hsh-run --workdir=/home/user/rdsu/hasher --builder -- rpm -q lushcheko-empty
+lushcheko-empty-1.0-alt1.noarch
++ hsh-run --workdir=/home/user/rdsu/hasher --builder -- which lushcheko-empty
+which: no lushcheko-empty in (/usr/bin:/bin:/usr/local/bin)

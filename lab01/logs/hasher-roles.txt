@@ -1,0 +1,19 @@
++ hsh-run --workdir=/home/user/rdsu/hasher --builder -- /bin/sh -c 'id; echo "$HOME"; tree -d "$HOME/RPM"; command -v tree'
+hsh-run: Executing wrapper: systemd-run  --user --scope --same-dir --property=Delegate=yes --send-sighup --collect
+Scope command line contains environment variable, which is not expanded by default for now, but will be expanded by default in the future. Use --expand-environment=yes/no to explicitly control it as needed.
+Running as unit: run-p6098-i6398.scope; invocation ID: 50ce5cd79ab34527a8c131529b9008ad
+uid=1002(builder) gid=1002(builder) groups=1002(builder)
+/usr/src
+/usr/src/RPM
+|-- BUILD
+|-- RPMS
+|   `-- noarch
+|-- SOURCES
+|-- SPECS
+`-- SRPMS
+
+7 directories
+/usr/bin/tree
++ hsh-run --workdir=/home/user/rdsu/hasher --rooter -- /bin/sh -c 'id; echo "$HOME"'
+uid=0(root) gid=0(root) groups=0(root)
+/root

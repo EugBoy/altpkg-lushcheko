@@ -1,0 +1,204 @@
++ rpm -qi libpng16 libpng-devel
+Name        : libpng16
+Version     : 1.6.56
+Release     : alt0.p11.1
+DistTag     : p11+412636.100.1.1
+Architecture: x86_64
+Install Date: Sun Nov 29 16:26:21 2026
+Group       : System/Libraries
+Size        : 327078
+License     : PNGv2
+Signature   : RSA/SHA512, Thu Mar 26 11:43:53 2026, Key ID e1130f0e925e1ff4
+Source RPM  : libpng16-1.6.56-alt0.p11.1.src.rpm
+Build Date  : Thu Mar 26 11:43:50 2026
+Build Host  : sbolshakov-p11.hasher.altlinux.org
+Relocations : (not relocatable)
+Packager    : Sergey Bolshakov <sbolshakov@altlinux.org>
+Vendor      : ALT Linux Team
+URL         : http://www.libpng.org/pub/png/
+Summary     : A library of functions for manipulating PNG image format files
+Description :
+libpng is a library implementing an interface for reading and writing
+PNG (Portable Network Graphics) format files.
+
+This package contains the runtime library files needed to run software
+using libpng.
+Name        : libpng-devel
+Version     : 1.6.56
+Release     : alt0.p11.1
+DistTag     : p11+412636.100.1.1
+Architecture: x86_64
+Install Date: Sun Nov 29 16:45:35 2026
+Group       : Development/C
+Size        : 343725
+License     : PNGv2
+Signature   : RSA/SHA512, Thu Mar 26 11:43:53 2026, Key ID e1130f0e925e1ff4
+Source RPM  : libpng16-1.6.56-alt0.p11.1.src.rpm
+Build Date  : Thu Mar 26 11:43:50 2026
+Build Host  : sbolshakov-p11.hasher.altlinux.org
+Relocations : (not relocatable)
+Packager    : Sergey Bolshakov <sbolshakov@altlinux.org>
+Vendor      : ALT Linux Team
+URL         : http://www.libpng.org/pub/png/
+Summary     : PNG development library
+Description :
+libpng is a library implementing an interface for reading and writing
+PNG (Portable Network Graphics) format files.
+
+This package contains the header and development files needed to build
+programs and packages using libpng.
++ rpm -q --requires libpng16
+libc.so.6(GLIBC_2.11)(64bit)
+libc.so.6(GLIBC_2.14)(64bit)
+libc.so.6(GLIBC_2.2.5)(64bit)
+libc.so.6(GLIBC_2.3.4)(64bit)
+libc.so.6(GLIBC_2.4)(64bit)
+libm.so.6(GLIBC_2.2.5)(64bit)
+libm.so.6(GLIBC_2.29)(64bit)
+libz.so.1()(64bit) >= set:kgb6dgrqrEa36BhazgXbrUgfpZC3
+rpmlib(SetVersions)
+libz.so.1(ZLIB_1.2.3.4)(64bit)
+rtld(GNU_HASH)
+rpmlib(PayloadIsLzma)
++ rpm -q --provides libpng16
+libpng = 1.6.56
+libpng16.so.16()(64bit) = set:lcQ5lh6tUi0wAJ10qWWOn88c2ZeLx0lx1XyqockzAn8loUHfV3t4l78dokmOwyVFWOSN08GeHyMF0jdMXn1dryE8eTP5ctQhwBmEDx41zJAZwyTDNb3weMqUUg9Zxx1JowbrMtiCff7q6efz8I08VOxoFJGx45h4id0K4t1b60Ovm7AgIQcR4wNdd5ZuIfZrqcBjAkZdHPxsTq2C859oeUE0uP4zbOsSZnnZoDawNCX4Lki1i8rkO8ZpNZwx8MnjTx5FmlCVZw4a9uTAz1n2qqloDzMjVgzCzs5CiObU3Nml7meOgoEqbZxNIcb9YDRZJ2gjscEnil5GNErxiEB265ENiDx1409e8fa2X93i1tShmzhXetU1o3DIw40uP9Zm4iechsWbfBNGAonwr72covsgm9qlDCISsGzCDABwV49qsnsF0TIhFmK3RfJhGkMZmQo0r0Zc71xn0Cnm2dzgMt3wZFCdHgV0QzLl2gRRcq2wX8uamQ00Cb
+libpng16.so.16(PNG16_0)(64bit)
+libpng16 = 1.6.56-alt0.p11.1:p11+412636.100.1.1
++ rpm -q --whatprovides libpng16
+libpng16-1.6.56-alt0.p11.1.x86_64
++ rpm -q --whatrequires 'libpng16.so.16()(64bit)'
+libslang2-2.3.3-alt1.x86_64
+libvncserver0-0.9.15-alt1.x86_64
+libzvbi-0.2.35-alt2.x86_64
+libplymouth-graphics-24.004.60-alt4.x86_64
+netpbm-10.85.04-alt2.x86_64
+libfreetype-2.13.2-alt1.x86_64
+libcairo-1.18.2-alt1.1.x86_64
+libgdk-pixbuf-2.44.6-alt1.x86_64
+gst-plugins-base1.0-1.26.10-alt1.x86_64
+libheif-1.21.2-alt1.x86_64
+libgd3-2.3.3-alt6.x86_64
+libGraphicsMagick-1.3.43-alt1.x86_64
+dvdauthor-0.7.2-alt4.x86_64
+libgs-10.06.0-alt1.x86_64
+libgxps-0.3.2-alt1.x86_64
+libqt6-gui-6.10.3-alt2.x86_64
+libqt5-gui-5.15.18-alt1.x86_64
+gst-plugins-good1.0-1.26.10-alt1.x86_64
+libopencv4.10-4.10.0-alt2.x86_64
+libgtk4-4.20.3-alt1.p11.1.x86_64
+libwebkitgtk6.0-2.48.1-alt1.x86_64
+libwebkit2gtk4.1-2.46.6-alt1.x86_64
+libpoppler156-26.01.0-alt1.x86_64
+localsearch-3.9.0-alt1.x86_64
+libcupsfilters2-2.1.1-alt2.x86_64
+java-21-openjdk-21.0.11.0.10-alt1.x86_64
+libzmf-0.0.1-alt1.x86_64
+sane-1.4.0-alt2.x86_64
+libreoffice-core-24.8.7.2-alt2.p11.3.x86_64
+libleptonica-1.83.1-alt1.x86_64
+libpodofo2-0.10.3-alt1.x86_64
+dia-0.97.4-alt0.9.x86_64
+sane-airscan-0.99.35-alt1.x86_64
+epsonscan2-6.7.82.0-alt2.x86_64
++ rpm -ql libpng16
+/usr/lib64/libpng16.so.16
+/usr/lib64/libpng16.so.16.56.0
+/usr/share/doc/libpng-1.6.56
+/usr/share/doc/libpng-1.6.56/CHANGES.xz
+/usr/share/doc/libpng-1.6.56/LICENSE
+/usr/share/doc/libpng-1.6.56/README
+/usr/share/man/man5/png.5.xz
++ rpm -ql libpng-devel
+/usr/bin/libpng-config
+/usr/bin/libpng16-config
+/usr/include/libpng16
+/usr/include/libpng16/png.h
+/usr/include/libpng16/pngconf.h
+/usr/include/libpng16/pnglibconf.h
+/usr/include/png.h
+/usr/include/pngconf.h
+/usr/include/pnglibconf.h
+/usr/lib64/libpng.so
+/usr/lib64/libpng16.so
+/usr/lib64/pkgconfig/libpng.pc
+/usr/lib64/pkgconfig/libpng16.pc
+/usr/share/doc/libpng-1.6.56
+/usr/share/doc/libpng-1.6.56/TODO
+/usr/share/doc/libpng-1.6.56/example.c
+/usr/share/doc/libpng-1.6.56/libpng-manual.txt.xz
+/usr/share/man/man3/libpng.3.xz
+/usr/share/man/man3/libpngpf.3.xz
+++ rpm -ql libpng-devel
+++ awk '/\/png\.h$/&&!seen++{print}'
++ header=/usr/include/libpng16/png.h
++ test -n /usr/include/libpng16/png.h
++ rpm -qf /usr/include/libpng16/png.h
+libpng-devel-1.6.56-alt0.p11.1.x86_64
++ rpm -ql libpng-devel
++ IFS=
++ read -r path
++ [[ /usr/bin/libpng-config == *.so ]]
++ IFS=
++ read -r path
++ [[ /usr/bin/libpng16-config == *.so ]]
++ IFS=
++ read -r path
++ [[ /usr/include/libpng16 == *.so ]]
++ IFS=
++ read -r path
++ [[ /usr/include/libpng16/png.h == *.so ]]
++ IFS=
++ read -r path
++ [[ /usr/include/libpng16/pngconf.h == *.so ]]
++ IFS=
++ read -r path
++ [[ /usr/include/libpng16/pnglibconf.h == *.so ]]
++ IFS=
++ read -r path
++ [[ /usr/include/png.h == *.so ]]
++ IFS=
++ read -r path
++ [[ /usr/include/pngconf.h == *.so ]]
++ IFS=
++ read -r path
++ [[ /usr/include/pnglibconf.h == *.so ]]
++ IFS=
++ read -r path
++ [[ /usr/lib64/libpng.so == *.so ]]
++ [[ -L /usr/lib64/libpng.so ]]
++ ls -l /usr/lib64/libpng.so
+lrwxrwxrwx 1 root root 11 Mar 26  2026 /usr/lib64/libpng.so -> libpng16.so
++ IFS=
++ read -r path
++ [[ /usr/lib64/libpng16.so == *.so ]]
++ [[ -L /usr/lib64/libpng16.so ]]
++ ls -l /usr/lib64/libpng16.so
+lrwxrwxrwx 1 root root 19 Mar 26  2026 /usr/lib64/libpng16.so -> libpng16.so.16.56.0
++ IFS=
++ read -r path
++ [[ /usr/lib64/pkgconfig/libpng.pc == *.so ]]
++ IFS=
++ read -r path
++ [[ /usr/lib64/pkgconfig/libpng16.pc == *.so ]]
++ IFS=
++ read -r path
++ [[ /usr/share/doc/libpng-1.6.56 == *.so ]]
++ IFS=
++ read -r path
++ [[ /usr/share/doc/libpng-1.6.56/TODO == *.so ]]
++ IFS=
++ read -r path
++ [[ /usr/share/doc/libpng-1.6.56/example.c == *.so ]]
++ IFS=
++ read -r path
++ [[ /usr/share/doc/libpng-1.6.56/libpng-manual.txt.xz == *.so ]]
++ IFS=
++ read -r path
++ [[ /usr/share/man/man3/libpng.3.xz == *.so ]]
++ IFS=
++ read -r path
++ [[ /usr/share/man/man3/libpngpf.3.xz == *.so ]]
++ IFS=
++ read -r path

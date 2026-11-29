@@ -1,0 +1,254 @@
+Reading Package Lists...
+Building Dependency Tree...
+make is already the newest version.
+tree is already the newest version.
+The following extra packages will be installed:
+  ash-static                 libtool-common
+  autoconf                   libtool_2.4
+  autoconf-common            libtsan2
+  autoconf_2.71              libvtv0
+  automake                   lz4
+  automake-common            m4
+  automake_1.16              mailcap
+  bash-builtin-lockf         mutt
+  bison                      mutt-default
+  bison-runtime              patch
+  cpio-static                perl-CPAN-Meta-Requirements
+  debugedit                  perl-Lingua-EN-Inflect
+  diffstat                   perl-RPM
+  elfutils                   perl-RPM-Vercmp
+  emacs-base                 perl-Text-CSV_XS
+  find-static                perl-threads
+  gcc13                      postfix
+  gettext-tools              postfix-control
+  glibc                      procmail
+  glibc-devel                python3-module-loguru
+  glibc-kernheaders          python3-module-progressbar2
+  glibc-kernheaders-generic  python3-module-python_utils
+  glibc-kernheaders-x86      python3-module-rpm
+  gnu-config                 python3-module-typing_extensions
+  kernel-headers-common      qa-robot
+  libasan8                   rpm-build-file
+  libasm                     rpm-build-perl
+  libbeecrypt7               rpm-macros-python
+  libcdb                     rpm-macros-python3
+  libcrypt-devel             rpm-macros-systemd
+  libhwasan0                 rpmpeek
+  libitm1                    rpmspec
+  liblsan0                   sendmail-common
+  librpm                     tmpdir.sh
+  librpmbuild                urlview
+  librpmbuild7               zlib-devel
+  libtool
+The following NEW packages will be installed:
+  ash-static                 librpmbuild7
+  autoconf                   libtool
+  autoconf-common            libtool-common
+  autoconf_2.71              libtool_2.4
+  automake                   libtsan2
+  automake-common            libvtv0
+  automake_1.16              lz4
+  bash-builtin-lockf         m4
+  bison                      mailcap
+  bison-runtime              mutt
+  cpio-static                mutt-default
+  debugedit                  patch
+  diffstat                   perl-CPAN-Meta-Requirements
+  elfutils                   perl-Lingua-EN-Inflect
+  emacs-base                 perl-RPM
+  find-static                perl-RPM-Vercmp
+  gcc                        perl-Text-CSV_XS
+  gcc13                      perl-threads
+  gettext-tools              postfix
+  git-core                   postfix-control
+  glibc                      procmail
+  glibc-devel                python3-module-loguru
+  glibc-kernheaders          python3-module-progressbar2
+  glibc-kernheaders-generic  python3-module-python_utils
+  glibc-kernheaders-x86      python3-module-rpm
+  gnu-config                 python3-module-typing_extensions
+  hasher                     qa-robot
+  hasher-priv                rpm-build
+  kernel-headers-common      rpm-build-file
+  libasan8                   rpm-build-perl
+  libasm                     rpm-macros-python
+  libbeecrypt7               rpm-macros-python3
+  libcdb                     rpm-macros-systemd
+  libcrypt-devel             rpmdevtools
+  libhwasan0                 rpmpeek
+  libitm1                    rpmspec
+  liblsan0                   sendmail-common
+  libpng-devel               tmpdir.sh
+  librpm                     urlview
+  librpmbuild                zlib-devel
+0 upgraded, 80 newly installed, 0 removed and 527 not upgraded.
+Need to get 35.1MB of archives.
+After unpacking 119MB of additional disk space will be used.
+Get:1 http://ftp.altlinux.org p11/branch/noarch/classic sendmail-common 1.7-alt3@1353029717 [5984B]
+Get:2 http://ftp.altlinux.org p11/branch/noarch/classic postfix-control 1.6.1-alt1:sisyphus+276788.100.1.1@1625233333 [4028B]
+Get:3 http://ftp.altlinux.org p11/branch/x86_64/classic procmail 3.22-alt11:p11+349380.100.1.1@1716736866 [155kB]
+Get:4 http://ftp.altlinux.org p11/branch/x86_64/classic libcdb 0.78-alt2:p11+349642.100.1.1@1716880825 [13.3kB]
+Get:5 http://ftp.altlinux.org p11/branch/x86_64/classic postfix 1:3.8.21-alt1:p11+433281.100.2.1@1790011504 [1544kB]
+Get:6 http://ftp.altlinux.org p11/branch/x86_64/classic ash-static 0.5.11.18.g6f6d1f2-alt3:sisyphus+345839.100.1.1@1714054913 [324kB]
+Get:7 http://ftp.altlinux.org p11/branch/noarch/classic autoconf-common 0.3.2-alt1:sisyphus+264199.100.1.1@1609281515 [3426B]
+Get:8 http://ftp.altlinux.org p11/branch/x86_64/classic m4 1.4.19.0.15.bb35-alt1:sisyphus+336930.2000.1.1@1703106995 [190kB]
+Get:9 http://ftp.altlinux.org p11/branch/noarch/classic gnu-config 2023.01.21-alt1:sisyphus+313857.100.1.1@1674301506 [29.9kB]
+Get:10 http://ftp.altlinux.org p11/branch/noarch/classic autoconf_2.71 2.71-alt3:sisyphus+327753.100.1.1@1692735633 [613kB]
+Get:11 http://ftp.altlinux.org p11/branch/noarch/classic autoconf 2:2.71-alt1:sisyphus+325013.300.1.1@1690141700 [5216B]
+Get:12 http://ftp.altlinux.org p11/branch/noarch/classic automake-common 0.4.2-alt1:sisyphus+264199.200.1.1@1609281542 [3482B]
+Get:13 http://ftp.altlinux.org p11/branch/x86_64/classic perl-threads 1:5.38.4-alt1.p11:p11+415674.400.4.1@1776697020 [63.0kB]
+Get:14 http://ftp.altlinux.org p11/branch/noarch/classic automake_1.16 1.16.5-alt1:sisyphus+325642.300.5.1@1690582104 [624kB]
+Get:15 http://ftp.altlinux.org p11/branch/noarch/classic automake 1:1.16-alt1:sisyphus+226889.100.2.1@1554763109 [3090B]
+Get:16 http://ftp.altlinux.org p11/branch/x86_64/classic bash-builtin-lockf 0.3.1-alt1.qa1:sisyphus+276262.100.1.2@1624930899 [4929B]
+Get:17 http://ftp.altlinux.org p11/branch/noarch/classic bison-runtime 3.8.2-alt1:sisyphus+336930.400.1.1@1703105149 [22.4kB]
+Get:18 http://ftp.altlinux.org p11/branch/x86_64/classic bison 3.8.2-alt1:sisyphus+336930.400.1.1@1703105149 [729kB]
+Get:19 http://ftp.altlinux.org p11/branch/x86_64/classic cpio-static 2.15-alt1:sisyphus+338924.100.1.1@1706126736 [437kB]
+Get:20 http://ftp.altlinux.org p11/branch/x86_64/classic debugedit 5.0.0.27.6dd2-alt1:sisyphus+347441.100.1.1@1714777408 [46.8kB]
+Get:21 http://ftp.altlinux.org p11/branch/x86_64/classic diffstat 1.64-alt1:sisyphus+346132.200.3.2@1716466240 [36.9kB]
+Get:22 http://ftp.altlinux.org p11/branch/x86_64/classic libasm 0.191-alt1:sisyphus+347509.100.1.1@1714859321 [26.4kB]
+Get:23 http://ftp.altlinux.org p11/branch/x86_64/classic elfutils 0.191-alt1:sisyphus+347509.100.1.1@1714859321 [428kB]
+Get:24 http://ftp.altlinux.org p11/branch/noarch/classic emacs-base 0.0.11-alt1:sisyphus+307458.200.1.1@1664286951 [16.4kB]
+Get:25 http://ftp.altlinux.org p11/branch/x86_64/classic find-static 4.9.0.0.9.e5c6-alt1:sisyphus+327286.4700.14.1@1711486980 [501kB]
+Get:26 http://ftp.altlinux.org p11/branch/noarch/classic glibc-kernheaders-generic 6.18-alt1:p11+413702.100.2.1@1775223363 [1506kB]
+Get:27 http://ftp.altlinux.org p11/branch/noarch/classic glibc-kernheaders-x86 6.18-alt1:p11+413702.100.2.1@1775223363 [62.6kB]
+Get:28 http://ftp.altlinux.org p11/branch/x86_64/classic glibc-kernheaders 6.18-alt1:p11+413702.100.2.1@1775223363 [17.3kB]
+Get:29 http://ftp.altlinux.org p11/branch/x86_64/classic kernel-headers-common 1.2.9-alt1:sisyphus+320648.100.1.1@1684309073 [14.2kB]
+Get:30 http://ftp.altlinux.org p11/branch/x86_64/classic libcrypt-devel 4.4.36-alt1:sisyphus+335411.100.1.1@1701329049 [18.6kB]
+Get:31 http://ftp.altlinux.org p11/branch/x86_64/classic glibc 6:2.38.0.223.f053ff-alt1.p11.1:p11+422743.100.3.2@1782898848 [46.7kB]
+Get:32 http://ftp.altlinux.org p11/branch/x86_64/classic glibc-devel 6:2.38.0.223.f053ff-alt1.p11.1:p11+422743.100.3.2@1782898848 [2172kB]
+Get:33 http://ftp.altlinux.org p11/branch/x86_64/classic libasan8 13.2.1-alt3:sisyphus+339335.100.1.1@1706563486 [437kB]
+Get:34 http://ftp.altlinux.org p11/branch/x86_64/classic libtsan2 13.2.1-alt3:sisyphus+339335.100.1.1@1706563486 [385kB]
+Get:35 http://ftp.altlinux.org p11/branch/x86_64/classic libitm1 13.2.1-alt3:sisyphus+339335.100.1.1@1706563486 [59.8kB]
+Get:36 http://ftp.altlinux.org p11/branch/x86_64/classic libhwasan0 13.2.1-alt3:sisyphus+339335.100.1.1@1706563486 [218kB]
+Get:37 http://ftp.altlinux.org p11/branch/x86_64/classic liblsan0 13.2.1-alt3:sisyphus+339335.100.1.1@1706563486 [212kB]
+Get:38 http://ftp.altlinux.org p11/branch/x86_64/classic libvtv0 13.2.1-alt3:sisyphus+339335.100.1.1@1706563486 [45.7kB]
+Get:39 http://ftp.altlinux.org p11/branch/x86_64/classic gcc13 13.2.1-alt3:sisyphus+339335.100.1.1@1706563486 [13.3MB]
+Get:40 http://ftp.altlinux.org p11/branch/x86_64/classic gcc 13-alt1:sisyphus+323337.300.1.1@1687267966 [7138B]
+Get:41 http://ftp.altlinux.org p11/branch/x86_64/classic gettext-tools 0.21-alt2:sisyphus+328153.300.3.1@1693315380 [1668kB]
+Get:42 http://ftp.altlinux.org p11/branch/x86_64/classic git-core 2.50.1-alt1:p11+390129.100.1.1@1752843551 [3957kB]
+Get:43 http://ftp.altlinux.org p11/branch/x86_64/classic hasher-priv 2.0.14-alt1:sisyphus+340406.500.5.1@1707822356 [70.2kB]
+Get:44 http://ftp.altlinux.org p11/branch/x86_64/classic lz4 1:1.9.4-alt1:sisyphus+309416.100.1.1@1667412981 [87.3kB]
+Get:45 http://ftp.altlinux.org p11/branch/noarch/classic hasher 1.7.7-alt1:p11+431578.100.5.1@1789233529 [84.3kB]
+Get:46 http://ftp.altlinux.org p11/branch/x86_64/classic libbeecrypt7 4.2.1-alt8:p11+348779.500.1.1@1716502739 [86.2kB]
+Get:47 http://ftp.altlinux.org p11/branch/x86_64/classic zlib-devel 1.3.1-alt1:sisyphus+342532.100.1.1@1710232285 [132kB]
+Get:48 http://ftp.altlinux.org p11/branch/x86_64/classic libpng-devel 1.6.56-alt0.p11.1:p11+412636.100.1.1@1774514630 [190kB]
+Get:49 http://ftp.altlinux.org p11/branch/x86_64/classic librpm 4.0.4.212-alt1:p11+418655.300.5.1@1782823081 [326kB]
+Get:50 http://ftp.altlinux.org p11/branch/x86_64/classic librpmbuild 4.0.4.212-alt1:p11+418655.300.5.1@1782823081 [171kB]
+Get:51 http://ftp.altlinux.org p11/branch/x86_64/classic librpmbuild7 4.13.0.1-alt45:p11+418689.100.2.1@1781016121 [147kB]
+Get:52 http://ftp.altlinux.org p11/branch/x86_64/classic libtool-common 0.2.3-alt1:p11+349000.100.1.1@1716588432 [7119B]
+Get:53 http://ftp.altlinux.org p11/branch/x86_64/classic libtool_2.4 2.4.7-alt5:sisyphus+341963.200.3.1@1711659208 [395kB]
+Get:54 http://ftp.altlinux.org p11/branch/noarch/classic libtool 3:2.4.2-alt7@1533461531 [2738B]
+Get:55 http://ftp.altlinux.org p11/branch/noarch/classic mailcap 2.1.48-alt1@1496070431 [25.8kB]
+Get:56 http://ftp.altlinux.org p11/branch/x86_64/classic urlview 1:0.9-alt3:sisyphus+328181.1500.3.1@1693325509 [19.4kB]
+Get:57 http://ftp.altlinux.org p11/branch/x86_64/classic mutt-default 3:2.1.1.0.3.g6c0f75cca-alt1:p11+430250.100.1.1@1787316375 [452kB]
+Get:58 http://ftp.altlinux.org p11/branch/x86_64/classic mutt 3:2.1.1.0.3.g6c0f75cca-alt1:p11+430250.100.1.1@1787316375 [1477kB]
+Get:59 http://ftp.altlinux.org p11/branch/x86_64/classic patch 2.7.6.0.27.7623-alt1:sisyphus+336930.2300.1.1@1703107341 [101kB]
+Get:60 http://ftp.altlinux.org p11/branch/noarch/classic perl-CPAN-Meta-Requirements 2.143-alt1:sisyphus+323462.100.1.1@1687421801 [15.4kB]
+Get:61 http://ftp.altlinux.org p11/branch/noarch/classic perl-Lingua-EN-Inflect 1.905-alt1:sisyphus+263269.100.1.1@1607654784 [34.1kB]
+Get:62 http://ftp.altlinux.org p11/branch/x86_64/classic perl-RPM 1.51-alt6:sisyphus+335067.11200.2.2@1701155034 [54.7kB]
+Get:63 http://ftp.altlinux.org p11/branch/noarch/classic perl-RPM-Vercmp 0.03-alt1:sisyphus+290396.100.1.1@1637578805 [3976B]
+Get:64 http://ftp.altlinux.org p11/branch/x86_64/classic perl-Text-CSV_XS 1.65-alt1:p11+437604.100.1.1@1792369069 [109kB]
+Get:65 http://ftp.altlinux.org p11/branch/noarch/classic python3-module-loguru 0.7.3-alt2:p11+365323.100.3.1@1734942699 [121kB]
+Get:66 http://ftp.altlinux.org p11/branch/noarch/classic python3-module-typing_extensions 4.15.0-alt2:p11+397165.74.80.1@1763985588 [90.1kB]
+Get:67 http://ftp.altlinux.org p11/branch/noarch/classic python3-module-python_utils 3.8.2-alt1:sisyphus+343069.100.1.1@1710857566 [56.0kB]
+Get:68 http://ftp.altlinux.org p11/branch/noarch/classic python3-module-progressbar2 4.4.2-alt1:sisyphus+342109.100.1.1@1709651606 [135kB]
+Get:69 http://ftp.altlinux.org p11/branch/x86_64/classic python3-module-rpm 4.13.0.1-alt45:p11+418689.100.2.1@1781016121 [139kB]
+Get:70 http://ftp.altlinux.org p11/branch/noarch/classic tmpdir.sh 0.3.10-alt1:sisyphus+334950.200.3.1@1700740276 [10.1kB]
+Get:71 http://ftp.altlinux.org p11/branch/noarch/classic rpmpeek 0.3.10-alt1:sisyphus+334950.200.3.1@1700740276 [9677B]
+Get:72 http://ftp.altlinux.org p11/branch/noarch/classic qa-robot 0.3.10-alt1:sisyphus+334950.200.3.1@1700740276 [38.3kB]
+Get:73 http://ftp.altlinux.org p11/branch/x86_64/classic rpm-build-file 4.26-alt18:p11+349465.100.1.1@1716791164 [142kB]
+Get:74 http://ftp.altlinux.org p11/branch/noarch/classic rpm-build-perl 0.85-alt6:sisyphus+335974.100.1.1@1701887945 [37.0kB]
+Get:75 http://ftp.altlinux.org p11/branch/noarch/classic rpm-macros-python 0.43.2-alt1:sisyphus+271106.100.1.1@1619868598 [22.3kB]
+Get:76 http://ftp.altlinux.org p11/branch/noarch/classic rpm-macros-python3 0.1.29-alt1:p11+398031.540.1.1@1762796334 [22.0kB]
+Get:77 http://ftp.altlinux.org p11/branch/noarch/classic rpm-macros-systemd 6-alt2:p11+356646.100.26.1@1729360985 [5995B]
+Get:78 http://ftp.altlinux.org p11/branch/noarch/classic rpmdevtools 9.6-alt2:sisyphus+306255.300.4.1@1662359595 [64.4kB]
+Get:79 http://ftp.altlinux.org p11/branch/x86_64/classic rpmspec 4.13.0.1-alt45:p11+418689.100.2.1@1781016121 [94.6kB]
+Get:80 http://ftp.altlinux.org p11/branch/x86_64/classic rpm-build 4.0.4.212-alt1:p11+418655.300.5.1@1782823081 [182kB]
+Fetched 35.1MB in 2s (15.7MB/s)
+Committing changes...
+Preparing...                            ################################# [100%]
+Updating / installing...
+ 1: gnu-config-2023.01.21-alt1          ################################# [  1%]
+ 2: automake-common-0.4.2-alt1          ################################# [  3%]
+ 3: m4-1.4.19.0.15.bb35-alt1            ################################# [  4%]
+ 4: perl-RPM-1.51-alt6                  ################################# [  5%]
+ 5: librpmbuild7-4.13.0.1-alt45         ################################# [  6%]
+ 6: glibc-kernheaders-generic-6.18-alt1 ################################# [  8%]
+ 7: glibc-kernheaders-x86-6.18-alt1     ################################# [  9%]
+ 8: glibc-kernheaders-6.18-alt1         ################################# [ 10%]
+ 9: autoconf-common-0.3.2-alt1          ################################# [ 11%]
+10: procmail-3.22-alt11                 ################################# [ 13%]
+11: autoconf_2.71-2.71-alt3             ################################# [ 14%]
+12: autoconf-2:2.71-alt1                ################################# [ 15%]
+13: kernel-headers-common-1.2.9-alt1    ################################# [ 16%]
+14: python3-module-rpm-4.13.0.1-alt45   ################################# [ 18%]
+15: rpmspec-4.13.0.1-alt45              ################################# [ 19%]
+16: perl-RPM-Vercmp-0.03-alt1           ################################# [ 20%]
+17: rpm-macros-systemd-6-alt2           ################################# [ 21%]
+18: rpm-macros-python3-0.1.29-alt1      ################################# [ 23%]
+19: rpm-macros-python-0.43.2-alt1       ################################# [ 24%]
+20: rpm-build-file-4.26-alt18           ################################# [ 25%]
+21: tmpdir.sh-0.3.10-alt1               ################################# [ 26%]
+22: rpmpeek-0.3.10-alt1                 ################################# [ 28%]
+23: python3-module-typing_extensions-4.15.0-alt2 ################################# [ 29%]
+24: python3-module-loguru-0.7.3-alt2    ################################# [ 30%]
+25: python3-module-python_utils-3.8.2-alt1 ################################# [ 31%]
+26: python3-module-progressbar2-4.4.2-alt1 ################################# [ 33%]
+27: perl-Text-CSV_XS-1.65-alt1          ################################# [ 34%]
+28: perl-Lingua-EN-Inflect-1.905-alt1   ################################# [ 35%]
+29: perl-CPAN-Meta-Requirements-2.143-alt1 ################################# [ 36%]
+30: rpm-build-perl-0.85-alt6            ################################# [ 38%]
+31: patch-2.7.6.0.27.7623-alt1          ################################# [ 39%]
+32: urlview-1:0.9-alt3                  ################################# [ 40%]
+33: mailcap-2.1.48-alt1                 ################################# [ 41%]
+34: libtool-common-0.2.3-alt1           ################################# [ 43%]
+35: libbeecrypt7-4.2.1-alt8             ################################# [ 44%]
+36: librpm-4.0.4.212-alt1               ################################# [ 45%]
+37: librpmbuild-4.0.4.212-alt1          ################################# [ 46%]
+38: lz4-1:1.9.4-alt1                    ################################# [ 48%]
+39: hasher-priv-2.0.14-alt1             ################################# [ 49%]
+40: libvtv0-13.2.1-alt3                 ################################# [ 50%]
+41: liblsan0-13.2.1-alt3                ################################# [ 51%]
+42: libhwasan0-13.2.1-alt3              ################################# [ 52%]
+43: libitm1-13.2.1-alt3                 ################################# [ 54%]
+44: libtsan2-13.2.1-alt3                ################################# [ 55%]
+45: libasan8-13.2.1-alt3                ################################# [ 56%]
+46: glibc-6:2.38.0.223.f053ff-alt1.p11.1 ################################# [ 58%]
+47: libcrypt-devel-4.4.36-alt1          ################################# [ 59%]
+48: glibc-devel-6:2.38.0.223.f053ff-alt1.p11.1 ################################# [ 60%]
+49: gcc13-13.2.1-alt3                   ################################# [ 61%]
+50: gcc-13-alt1                         ################################# [ 63%]
+51: zlib-devel-1.3.1-alt1               ################################# [ 64%]
+52: find-static-4.9.0.0.9.e5c6-alt1     ################################# [ 65%]
+53: emacs-base-0.0.11-alt1              ################################# [ 66%]
+54: gettext-tools-0.21-alt2             ################################# [ 68%]
+55: libasm-0.191-alt1                   ################################# [ 69%]
+56: elfutils-0.191-alt1                 ################################# [ 70%]
+57: diffstat-1.64-alt1                  ################################# [ 71%]
+58: debugedit-5.0.0.27.6dd2-alt1        ################################# [ 73%]
+59: cpio-static-2.15-alt1               ################################# [ 74%]
+60: bison-runtime-3.8.2-alt1            ################################# [ 75%]
+61: bison-3.8.2-alt1                    ################################# [ 76%]
+62: bash-builtin-lockf-0.3.1-alt1.qa1   ################################# [ 78%]
+63: perl-threads-1:5.38.4-alt1.p11      ################################# [ 79%]
+64: automake_1.16-1.16.5-alt1           ################################# [ 80%]
+65: automake-1:1.16-alt1                ################################# [ 81%]
+66: libtool_2.4-2.4.7-alt5              ################################# [ 83%]
+67: libtool-3:2.4.2-alt7                ################################# [ 84%]
+68: ash-static-0.5.11.18.g6f6d1f2-alt3  ################################# [ 85%]
+69: hasher-1.7.7-alt1                   ################################# [ 86%]
+70: libcdb-0.78-alt2                    ################################# [ 88%]
+71: postfix-control-1.6.1-alt1          ################################# [ 89%]
+72: sendmail-common-1.7-alt3            ################################# [ 90%]
+73: postfix-1:3.8.21-alt1               ################################# [ 91%]
+    COMPATIBILITY: editing /etc/postfix/main.cf, setting
+    inet_protocols=ipv4.  Specify inet_protocols explicitly if you want
+    to enable IPv6.  In a future release IPv6 will be enabled by default.
+74: mutt-3:2.1.1.0.3.g6c0f75cca-alt1    ################################# [ 93%]
+75: mutt-default-3:2.1.1.0.3.g6c0f75cca-alt1 ################################# [ 94%]
+76: qa-robot-0.3.10-alt1                ################################# [ 95%]
+77: rpmdevtools-9.6-alt2                ################################# [ 96%]
+78: rpm-build-4.0.4.212-alt1            ################################# [ 98%]
+79: git-core-2.50.1-alt1                ################################# [ 99%]
+80: libpng-devel-1.6.56-alt0.p11.1      ################################# [100%]
+Done.

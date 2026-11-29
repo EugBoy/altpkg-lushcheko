@@ -1,0 +1,5 @@
+lushcheko-lab01 1.0 alt1
+/usr/bin/lushcheko-lab01
+/bin/sh
+rpmlib(PayloadIsLzma)
+23c27251a4c2d882976386cf829062ba63fbf63a859b26c78e109fe8a43875d7  -
