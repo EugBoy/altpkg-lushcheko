@@ -1,0 +1,8 @@
+rdsu-tasks 1.0 alt1
+/usr/bin/rdsu-tasks
+/bin/bash
+coreutils
+dialog
+gawk
+sed
+rpmlib(PayloadIsLzma)

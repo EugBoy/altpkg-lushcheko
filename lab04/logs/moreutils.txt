@@ -1,0 +1,4 @@
+0 /tmp/.private/user/tmp.I5IOefjFzL/bad
+a
+z
+17:34:49 payload

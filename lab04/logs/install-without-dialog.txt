@@ -1,0 +1,2 @@
+error: Failed dependencies:
+	dialog is needed by rdsu-tasks-1.0-alt1.noarch

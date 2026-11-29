@@ -1,0 +1,3 @@
+pending=2
+Usage: rdsu-tasks [add TEXT|done NUMBER|list]
+old-count-exit=2

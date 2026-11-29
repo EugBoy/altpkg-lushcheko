@@ -1,0 +1,23 @@
+cd is a shell builtin
+printf is a shell builtin
+printf is /bin/printf
+printf is /usr/bin/printf
+grep is /bin/grep
+grep is /usr/bin/grep
+awk is /bin/awk
+awk is /usr/bin/awk
+sort is /bin/sort
+sort is /usr/bin/sort
+rdsu_echo is aliased to `echo'
+grep-3.11.0.20.dd8f-alt1.x86_64
+gawk-5.1.0.0.213.d04f-alt1.x86_64
+gawk-5.1.0.0.213.d04f-alt1.x86_64
+coreutils-9.4.0.75.7f2c97-alt1.x86_64
+coreutils-9.4.0.75.7f2c97-alt1.x86_64
+unexported=<>
+exported=<parent>
+parent=<parent>
+beta:gamma
+gamma
+alpha:beta
+alpha

@@ -1,0 +1,4 @@
+PASS mode=600 exit=0 file removed
+PASS mode=600 exit=4 file removed
+PASS mode=600 exit=130 file removed
+PASS mode=600 exit=143 file removed

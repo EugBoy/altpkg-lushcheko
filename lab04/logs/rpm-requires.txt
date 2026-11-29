@@ -1,0 +1,6 @@
+/bin/bash
+coreutils
+dialog
+gawk
+sed
+rpmlib(PayloadIsLzma)

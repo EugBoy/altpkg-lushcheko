@@ -1,0 +1,10 @@
+rdsu-tasks 1.0 alt1
+* Sun Nov 29 2026 Evgen Lushcheko <68354581+EugBoy@users.noreply.github.com> 1.0-alt1
+- Initial package.
+
+rdsu-tasks 1.1 alt2
+* Sun Nov 29 2026 Evgen Lushcheko <68354581+EugBoy@users.noreply.github.com> 1.1-alt2
+- Add pending task count.
+
+* Sun Nov 29 2026 Evgen Lushcheko <68354581+EugBoy@users.noreply.github.com> 1.0-alt1
+- Initial package.

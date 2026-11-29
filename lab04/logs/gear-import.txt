@@ -1,0 +1,11 @@
+[srpms (root-commit) 5b6ee9d] 1.0-alt1
+ 3 files changed, 96 insertions(+)
+ create mode 100644 .gear/rules
+ create mode 100755 rdsu-tasks-1.0.sh
+ create mode 100644 rdsu-tasks.spec
+gear-srpmimport: Imported /home/user/rdsu/packages/rdsu-tasks-1.0-alt1.src.rpm
+gear-srpmimport: Created master branch
+* master
+  srpms
+1.0-alt1
+copy: *.sh

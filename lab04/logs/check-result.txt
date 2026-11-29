@@ -1,0 +1,13 @@
+PASS Shell and pipeline
+PASS mode=600 exit=0 file removed
+PASS mode=600 exit=4 file removed
+PASS mode=600 exit=130 file removed
+PASS mode=600 exit=143 file removed
+PASS Temporary files and signals
+PASS Text tools and locale
+Three entries retained, status and spaces verified.
+PASS Task updates
+PASS Dialog in a pseudo-terminal
+PASS RPM requirements and installation
+PASS GEAR export and both versions
+PASS=7 FAIL=0

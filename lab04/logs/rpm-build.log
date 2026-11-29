@@ -1,0 +1,27 @@
+Executing(%install): /bin/sh -e /usr/src/tmp/rpmb-tmp.gSJN2E
++ umask 022
++ /bin/mkdir -p /usr/src/RPM/BUILD
++ cd /usr/src/RPM/BUILD
++ /bin/chmod -Rf u+rwX -- /usr/src/tmp/rdsu-tasks-buildroot
++ :
++ /bin/rm -rf -- /usr/src/tmp/rdsu-tasks-buildroot
++ PATH=/usr/libexec/rpm-build:/usr/bin:/bin:/usr/local/bin
++ install -pDm755 /usr/src/RPM/SOURCES/rdsu-tasks-1.0.sh /usr/src/tmp/rdsu-tasks-buildroot/usr/bin/rdsu-tasks
++ /usr/lib/rpm/brp-alt
+Cleaning files in /usr/src/tmp/rdsu-tasks-buildroot (auto)
+Verifying and fixing files in /usr/src/tmp/rdsu-tasks-buildroot (binconfig,pkgconfig,libtool,desktop,gnuconfig)
+Checking contents of files in /usr/src/tmp/rdsu-tasks-buildroot/ (default)
+Compressing files in /usr/src/tmp/rdsu-tasks-buildroot (auto)
+Verifying ELF objects in /usr/src/tmp/rdsu-tasks-buildroot (arch=normal,fhs=normal,lfs=relaxed,lint=relaxed,rpath=normal,stack=normal,textrel=normal,unresolved=normal)
+Splitting links to aliased files under /{,s}bin in /usr/src/tmp/rdsu-tasks-buildroot
+Processing files: rdsu-tasks-1.0-alt1
+Finding Provides (using /usr/lib/rpm/find-provides)
+Executing(+autodep): /bin/sh -e /usr/src/tmp/rpmb-autodep.6CAREI
+find-provides: running scripts (debuginfo,lib,pam,perl,pkgconfig,python,python3,shell,sysusers)
+Finding Requires (using /usr/lib/rpm/find-requires)
+Executing(+autodep): /bin/sh -e /usr/src/tmp/rpmb-autodep.Hc82E8
+find-requires: running scripts (cpp,debuginfo,files,lib,pam,perl,pkgconfig,pkgconfiglib,python,python3,rpmlib,shebang,shell,static,symlinks,systemd-services)
+find-requires: FINDPACKAGE-COMMANDS: awk dialog mkdir mktemp sed touch
+Requires: /bin/bash, coreutils, dialog, gawk, sed
+Wrote: /usr/src/RPM/SRPMS/rdsu-tasks-1.0-alt1.src.rpm (w2.lzdio)
+Wrote: /usr/src/RPM/RPMS/noarch/rdsu-tasks-1.0-alt1.noarch.rpm (w2.lzdio)
