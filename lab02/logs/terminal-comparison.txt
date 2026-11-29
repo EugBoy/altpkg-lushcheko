@@ -1,0 +1,3 @@
+terminal-correct: 69 identical content lines
+terminal-build-rpm: 69 identical content lines
+terminal-runtime: 69 identical content lines

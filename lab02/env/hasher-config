@@ -1,0 +1,2 @@
+packager='Evgen Lushcheko <68354581+EugBoy@users.noreply.github.com>'
+no_sisyphus_check=packager,changelog,gpg

@@ -1,0 +1,5 @@
+SRPMS.hasher/lushcheko-lab01-1.0-alt1.src.rpm
+SRPMS.hasher/rdsu-show-1.0-alt1.src.rpm
+x86_64/RPMS.hasher/lushcheko-lab01-1.0-alt1.noarch.rpm
+x86_64/RPMS.hasher/rdsu-show-1.0-alt1.x86_64.rpm
+x86_64/RPMS.hasher/rdsu-show-debuginfo-1.0-alt1.x86_64.rpm

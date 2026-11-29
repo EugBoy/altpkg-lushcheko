@@ -1,0 +1,1 @@
+<13>Nov 29 14:15:57 rpm: rdsu-show-1.0-alt1 1795961757 installed

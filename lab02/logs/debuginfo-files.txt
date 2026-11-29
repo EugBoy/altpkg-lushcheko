@@ -1,0 +1,6 @@
+/usr/lib/debug/.build-id/0b
+/usr/lib/debug/.build-id/0b/dd959ee493fdc0d368150a6ccc30ffc6f6bb19
+/usr/lib/debug/.build-id/0b/dd959ee493fdc0d368150a6ccc30ffc6f6bb19.debug
+/usr/lib/debug/usr/bin/Show.debug
+/usr/src/debug/rdsu-show-1.0
+/usr/src/debug/rdsu-show-1.0/show.c

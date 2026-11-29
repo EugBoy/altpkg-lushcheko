@@ -1,0 +1,18 @@
+Name        : rdsu-show
+Version     : 1.0
+Release     : alt1
+Architecture: x86_64
+Install Date: (not installed)
+Group       : Text tools
+Size        : 14600
+License     : MIT
+Signature   : (none)
+Source RPM  : rdsu-show-1.0-alt1.src.rpm
+Build Date  : Sun Nov 29 17:20:44 2026
+Build Host  : user.hasher.altlinux.org
+Relocations : (not relocatable)
+Packager    : Evgen Lushcheko <68354581+EugBoy@users.noreply.github.com>
+Vendor      : ALT Linux Team
+Summary     : Terminal file pager
+Description :
+Show displays a text file one page at a time with ncurses.

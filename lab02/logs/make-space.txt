@@ -1,0 +1,3 @@
+make: Entering directory '/home/user/rdsu/altpkg-lushcheko/lab02/sources'
+/home/user/rdsu/packages/space.mk:10: *** missing separator.  Stop.
+make: Leaving directory '/home/user/rdsu/altpkg-lushcheko/lab02/sources'

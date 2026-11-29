@@ -1,0 +1,11 @@
+  57 logs/terminfo-xterm.txt
+  24 logs/terminfo-vt100.txt
+  81 total
+xterm: 8
+80
+24
+ 1b 4f 50
+vt100: -1
+80
+24
+ 1b 4f 50

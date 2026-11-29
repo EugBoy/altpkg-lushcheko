@@ -1,0 +1,1 @@
+TERM=xterm exit=0 pages=3

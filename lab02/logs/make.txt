@@ -1,0 +1,18 @@
+make: Entering directory '/home/user/rdsu/altpkg-lushcheko/lab02/sources'
+rm -f Show show.o
+make: Leaving directory '/home/user/rdsu/altpkg-lushcheko/lab02/sources'
+make: Entering directory '/home/user/rdsu/altpkg-lushcheko/lab02/sources'
+cc -O2 -g -Wall -Wextra -D_DEFAULT_SOURCE -D_XOPEN_SOURCE=600  -c -o show.o show.c
+cc  -o Show show.o -lncurses -ltinfo
+make: Leaving directory '/home/user/rdsu/altpkg-lushcheko/lab02/sources'
+make: Entering directory '/home/user/rdsu/altpkg-lushcheko/lab02/sources'
+make: Nothing to be done for 'all'.
+make: Leaving directory '/home/user/rdsu/altpkg-lushcheko/lab02/sources'
+make: Entering directory '/home/user/rdsu/altpkg-lushcheko/lab02/sources'
+cc -O2 -g -Wall -Wextra -D_DEFAULT_SOURCE -D_XOPEN_SOURCE=600  -c -o show.o show.c
+cc  -o Show show.o -lncurses -ltinfo
+make: Leaving directory '/home/user/rdsu/altpkg-lushcheko/lab02/sources'
+make: Entering directory '/home/user/rdsu/altpkg-lushcheko/lab02/sources'
+rm -f Show show.o
+make: Leaving directory '/home/user/rdsu/altpkg-lushcheko/lab02/sources'
+clean: executable and object absent

@@ -1,0 +1,2 @@
+intr=03 erase=7f kill=15 eof=04
+(b'ab\n', b'done\n', b'')

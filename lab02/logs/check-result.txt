@@ -1,0 +1,8 @@
+PASS Terminal modes, capabilities and bytes
+PASS Program and interactive pagination
+PASS Missing arguments and file failures
+PASS Linker and make diagnostics
+PASS RPM build and runtime dependencies
+PASS Repository and debug subpackage
+PASS Hasher repository present
+PASS=7 FAIL=0 SKIP=0
