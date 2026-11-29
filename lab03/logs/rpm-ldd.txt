@@ -1,0 +1,4 @@
+	linux-vdso.so.1 (0x00007f6577558000)
+	liblines.so.1 => /lib64/liblines.so.1 (0x00007f6577546000)
+	libc.so.6 => /lib64/libc.so.6 (0x00007f657735e000)
+	/lib64/ld-linux-x86-64.so.2 (0x00007f657755a000)

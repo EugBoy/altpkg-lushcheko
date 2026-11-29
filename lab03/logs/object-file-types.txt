@@ -1,0 +1,3 @@
+/tmp/.private/user/tmp.9ejMO0rBpk/counter.o: ELF 64-bit LSB relocatable, x86-64, version 1 (SYSV), not stripped
+/tmp/.private/user/tmp.9ejMO0rBpk/main.o:    ELF 64-bit LSB relocatable, x86-64, version 1 (SYSV), not stripped
+/tmp/.private/user/tmp.9ejMO0rBpk/output.o:  ELF 64-bit LSB relocatable, x86-64, version 1 (SYSV), not stripped

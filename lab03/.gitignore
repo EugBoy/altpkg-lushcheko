@@ -1,0 +1,7 @@
+/sources/*.a
+/sources/*.so*
+/sources/lines-direct
+/sources/lines-shared
+/sources/lines-archive
+/sources/test-output/
+/sources/*.o

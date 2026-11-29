@@ -1,0 +1,2 @@
+rdsu-lines-1.0-alt1.x86_64.rpm
+rdsu-lines-debuginfo-1.0-alt1.x86_64.rpm

@@ -1,0 +1,9 @@
+rm -f main.o output.o counter.o output.pic.o counter.pic.o
+rm -f lines-direct lines-archive lines-shared liblines.a liblines.so liblines.so.1 liblines.so.1.0
+rm -rf test-output
+Makefile
+compare.sh
+counter.c
+lines.h
+main.c
+output.c

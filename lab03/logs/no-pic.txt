@@ -1,0 +1,4 @@
+ld: /tmp/.private/user/tmp.9ejMO0rBpk/output.o: warning: relocation against `line_number' in read-only section `.text'
+ld: /tmp/.private/user/tmp.9ejMO0rBpk/output.o: relocation R_X86_64_PC32 against symbol `line_number' can not be used when making a shared object; recompile with -fPIC
+ld: final link failed: bad value
+collect2: error: ld returned 1 exit status

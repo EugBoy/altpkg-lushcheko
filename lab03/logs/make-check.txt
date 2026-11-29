@@ -1,0 +1,18 @@
+cc  -O2 -g -Wall -Wextra -c -o main.o main.c
+cc  -O2 -g -Wall -Wextra -c -o output.o output.c
+cc  -O2 -g -Wall -Wextra -c -o counter.o counter.c
+cc  -o lines-direct main.o output.o counter.o
+ar -rv liblines.a output.o
+ar: creating liblines.a
+a - output.o
+ar -rv liblines.a counter.o
+a - counter.o
+cc  -o lines-archive main.o -L. -l:liblines.a
+cc  -O2 -g -Wall -Wextra -fPIC -c -o output.pic.o output.c
+cc  -O2 -g -Wall -Wextra -fPIC -c -o counter.pic.o counter.c
+cc  -shared -Wl,-soname,liblines.so.1 -o liblines.so.1.0 output.pic.o counter.pic.o
+ln -sfn liblines.so.1.0 liblines.so.1
+ln -sfn liblines.so.1 liblines.so
+cc  -o lines-shared main.o -L. -llines
+bash compare.sh
+All output comparisons passed.

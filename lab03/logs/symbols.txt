@@ -1,0 +1,18 @@
+
+/tmp/.private/user/tmp.9ejMO0rBpk/main.o:
+                 U emit_help
+                 U emit_line
+                 U line_number
+0000000000000000 T main
+                 U puts
+
+/tmp/.private/user/tmp.9ejMO0rBpk/output.o:
+000000000000003e T emit_help
+0000000000000000 T emit_line
+                 U fprintf
+                 U line_number
+                 U printf
+                 U stderr
+
+/tmp/.private/user/tmp.9ejMO0rBpk/counter.o:
+0000000000000000 B line_number

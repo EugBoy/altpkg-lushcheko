@@ -1,0 +1,4 @@
+cc  -O2 -g -Wall -Wextra -c -o main.o main.c
+cc  -O2 -g -Wall -Wextra -c -o output.o output.c
+cc  -O2 -g -Wall -Wextra -c -o counter.o counter.c
+cc -o lines-direct main.o output.o counter.o

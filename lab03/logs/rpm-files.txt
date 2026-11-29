@@ -1,0 +1,4 @@
+/usr/bin/rdsu-lines-archive
+/usr/bin/rdsu-lines-shared
+/usr/lib64/liblines.so.1
+/usr/lib64/liblines.so.1.0

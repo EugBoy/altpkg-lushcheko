@@ -1,0 +1,5 @@
+ld: /tmp/.private/user/ccYv6crf.o: in function `duplicate':
+output.c:(.text+0x0): multiple definition of `duplicate'; /tmp/.private/user/ccPsUCFj.o:main.c:(.text+0x0): first defined here
+ld: /tmp/.private/user/ccqpklOM.o: in function `duplicate':
+counter.c:(.text+0x0): multiple definition of `duplicate'; /tmp/.private/user/ccPsUCFj.o:main.c:(.text+0x0): first defined here
+collect2: error: ld returned 1 exit status

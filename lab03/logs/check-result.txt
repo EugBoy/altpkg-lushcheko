@@ -1,0 +1,8 @@
+PASS Preprocess, compile and link
+PASS Defined symbols and libc
+PASS Selective recompilation and phony targets
+PASS Archive, PIC and dynamic loader
+PASS Compare stdout and stderr
+PASS RPM installation and loader logs
+PASS Installed RPM
+PASS=7 FAIL=0 SKIP=0
