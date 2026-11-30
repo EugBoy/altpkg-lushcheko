@@ -41,7 +41,7 @@ check 'Shell and pipeline' shell_log
 check 'Temporary files and signals' python3 check/check-temp.py
 check 'Text tools and locale' text_log
 check 'Task updates' bash check/check-tasks.sh
-check 'Dialog in a pseudo-terminal' grep -aq 'RDSU Task List' logs/dialog.txt
+check 'Dialog in a pseudo-terminal' python3 check/check-dialog.py
 check 'RPM requirements and installation' package
 check 'GEAR export and both versions' gear
 printf 'PASS=%s FAIL=%s\n' "$passed" "$failed"
