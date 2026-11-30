@@ -1,0 +1,2 @@
+  --disable-keypad        Disable function key decoding
+  --with-margin=N         Set margin in cells (0 to 9)

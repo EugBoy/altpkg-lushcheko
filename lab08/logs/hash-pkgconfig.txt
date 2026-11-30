@@ -1,0 +1,8 @@
+-D_DEFAULT_SOURCE -D_XOPEN_SOURCE=600 -lreadline
+-D_DEFAULT_SOURCE -D_XOPEN_SOURCE=600 -lncursesw -ltinfo
+Package librhash was not found in the pkg-config search path.
+Perhaps you should add the directory containing `librhash.pc'
+to the PKG_CONFIG_PATH environment variable
+No package 'librhash' found
+/usr/include/rhash.h
+/usr/lib64/librhash.so

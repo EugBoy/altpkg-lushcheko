@@ -1,0 +1,4 @@
+#define ENABLE_KEYPAD 1
+#define KEY_MARGIN 3
+#define PACKAGE_BUGREPORT "https://github.com/EugBoy/altpkg-lushcheko/issues"
+#define PACKAGE_STRING "rdsu-keys 1.0"

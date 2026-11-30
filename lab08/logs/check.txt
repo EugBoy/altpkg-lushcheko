@@ -1,0 +1,8 @@
+PASS autoreconf
+PASS mandatory-library
+PASS configure-and-tests
+PASS config-header
+PASS pseudo-terminal
+PASS hash
+SKIP rpm (pass both package paths)
+PASS=6 FAIL=0 SKIP=1
