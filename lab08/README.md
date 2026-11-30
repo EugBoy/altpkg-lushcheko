@@ -14,3 +14,5 @@ Make исполняет правила сборки, но сам не обнар
 GEAR-репозиторий пакета размещён в ветке lab08-gear. Spec вызывает autoreconf, configure, make, make check и установку. Переключатель keypad передаётся rpmbuild без изменения spec.
 
 Для проверки выполнить bash check/check-lab08.sh. Если переданы пути к двум RPM, сценарий также сверяет имена установленных файлов. Нужны компилятор, Autotools, libncursesw-devel, librhash-devel и утилита script.
+
+Цель make clean-generated удаляет перечисленные игнорируемые файлы настройки из каталога исходников. Перед новой сборкой выполните autoreconf -fi.
