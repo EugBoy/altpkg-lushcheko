@@ -1,2 +1,2 @@
-CHECK current=5
-CHECK current=8
+CHECK index=2 current=5
+CHECK index=3 current=8

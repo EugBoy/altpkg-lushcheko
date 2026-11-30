@@ -37,7 +37,11 @@ check debug-info debug
 check gdb-condition scenario condition
 check gdb-range scenario range
 skip 'system debuginfo and server: separate network and package setup'
-skip 'hasher: separate privileged configuration'
+if [[ -n ${LAB05_HASHER_WORKDIR:-} ]]; then
+    check hasher-packages hsh-run --workdir="$LAB05_HASHER_WORKDIR" --builder -- rpm -q gdb gdbserver
+else
+    skip 'hasher: LAB05_HASHER_WORKDIR is unset'
+fi
 skip 'remote and attach: separate target configuration'
 printf 'PASS=%d FAIL=%d SKIP=%d\n' "$passed" "$failed" "$skipped"
 (( failed == 0 ))
