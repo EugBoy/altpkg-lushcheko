@@ -32,9 +32,11 @@ injection() {
 }
 check build make -s -C sources all
 check trace trace
+check cumulative-filters bash check/trace-filters.sh
 check preload preload
 check transfer-and-signals make -s -C sources check
 check injection injection
+check injection-range bash check/inject-range.sh
 if [[ -n ${LAB07_RPM:-} ]]; then
     rpm_contents() {
         rpm -qpl "$LAB07_RPM" >"$directory/trace" &&
