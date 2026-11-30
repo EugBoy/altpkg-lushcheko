@@ -1,0 +1,12 @@
+glob: axb
+ERE: axb a?b ab 
+unquoted: axb 
+quoted: axb a?b ab 
+noglob: axb a?b ab 
+aa0
+a+b
+aaab
+abc-42
+1: 0:3 abc
+2: 4:6 42
+42:abc

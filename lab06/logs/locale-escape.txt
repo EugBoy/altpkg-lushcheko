@@ -1,0 +1,7 @@
+C: alpha abc aaaa aab 
+ru_RU.utf8: alpha abc aaaa aab Жук 
+ 61 5c 74 62 0a 61 5c 74 62 0a
+ 61 09 62 0a 61 5c 74 62 0a
+ 5c 31
+ 5c 5c 31
+ 5c 31

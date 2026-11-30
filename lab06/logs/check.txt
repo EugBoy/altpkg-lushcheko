@@ -1,0 +1,9 @@
+PASS build
+PASS globs
+PASS patterns
+PASS match
+PASS captures
+PASS replacement
+PASS diagnostics
+SKIP rpm (LAB06_RPM is unset)
+PASS=7 FAIL=0 SKIP=1

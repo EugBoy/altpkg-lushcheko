@@ -1,0 +1,17 @@
+a: 6
+a.c: 1
+[0-9]: 3
+[^a-z]: 9
+(red|blue): 2
+a*: 13
+a+: 6
+^a: 6
+a$: 3
+^[a-zA-Z_][a-zA-Z_0-9]*$: 6
+^[0-9]+$: 2
+1:aaaa
+red red
+X abc abc
+X X X
+XYZ XYZ XYZ
+42:abc (abc-42)

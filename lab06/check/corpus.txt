@@ -1,0 +1,13 @@
+alpha
+abc
+aaaa
+aab
+item_7
+_foo
+42
+007
+a+b
+red red
+blue red
+Жук
+aaaa aaa

@@ -1,0 +1,8 @@
+suffix: a1.txt a2.txt ab.txt x9.txt
+question: a1.txt a2.txt ab.txt
+set: a1.txt a2.txt
+range: a1.txt a2.txt
+excluded: ab.txt
+case: match
+unmatched: z*.txt
+noglob: *.txt
