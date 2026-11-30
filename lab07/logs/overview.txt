@@ -1,0 +1,14 @@
+   46 logs/full.txt
+   10 logs/files.txt
+    4 logs/openat.txt
+    1 logs/path.txt
+    4 logs/success.txt
+  129 logs/parent.txt
+  240 logs/children.txt
+  434 total
+240
+6546  execve("/bin/sh", ["sh", "-c", "/bin/echo child; /bin/cat check/"...], 0x7ffe3eec0b50 /* 18 vars */) = 0
+6547  execve("/bin/echo", ["/bin/echo", "child"], 0x562702088990 /* 18 vars */) = 0
+6546  --- SIGCHLD {si_signo=SIGCHLD, si_code=CLD_EXITED, si_pid=6547, si_uid=1000, si_status=0, si_utime=0, si_stime=0} ---
+6548  execve("/bin/cat", ["/bin/cat", "check/input.txt"], 0x56270208afe0 /* 18 vars */) = 0
+6546  --- SIGCHLD {si_signo=SIGCHLD, si_code=CLD_EXITED, si_pid=6548, si_uid=1000, si_status=0, si_utime=0, si_stime=0} ---

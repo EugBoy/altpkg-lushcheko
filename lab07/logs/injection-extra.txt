@@ -1,0 +1,5 @@
+openat exit=3 open source: Permission denied
+write exit=6 write destination: No space left on device
+unlink exit=8 remove source: Operation not permitted
+preload keep-example exit=8
+preload remove-example exit=0

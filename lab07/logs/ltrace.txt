@@ -1,0 +1,7 @@
+strlen('c')                                      = 15
+strcmp('c', 'e')                                 = -2
+open('c', 0)                                     = 3
+read(3, 0x7fff92ba4927, 1)                       = 1
+close(3)                                         = 0
+__printf_chk(2, <void>)                          = 31
++++ exited (status 0) +++

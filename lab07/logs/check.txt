@@ -1,0 +1,24 @@
+PASS build
+PASS trace
+PASS preload
+PASS arguments: exit=2
+Usage: /home/user/rdsu/altpkg-lushcheko/lab07/sources/rdsu-transfer SOURCE DESTINATION
+PASS missing: exit=3
+open source: No such file or directory
+PASS unreadable: exit=3
+open source: Permission denied
+PASS unwritable: exit=4
+create destination: Permission denied
+PASS same-file: exit=4
+source and destination: Invalid argument
+PASS overwrite: exit=0
+PASS read-directory: exit=5
+read source: Is a directory
+PASS signal-io ordinary
+PASS signal-io read-error
+PASS signal-io retval
+PASS signal-io signal
+PASS transfer-and-signals
+PASS injection
+SKIP rpm (LAB07_RPM is unset)
+PASS=5 FAIL=0 SKIP=1

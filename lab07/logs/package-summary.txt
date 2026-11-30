@@ -1,0 +1,10 @@
+Wrote: /usr/src/in/srpm/rdsu-transfer-1.0-alt2.src.rpm (w1.gzdio)
+PASS signal-io ordinary
+PASS signal-io read-error
+PASS signal-io retval
+PASS signal-io signal
+Wrote: /usr/src/RPM/SRPMS/rdsu-transfer-1.0-alt2.src.rpm (w2.lzdio)
+Wrote: /usr/src/RPM/RPMS/x86_64/rdsu-transfer-1.0-alt2.x86_64.rpm (w2.lzdio)
+Wrote: /usr/src/RPM/RPMS/x86_64/rdsu-transfer-debuginfo-1.0-alt2.x86_64.rpm (w2.lzdio)
+/usr/bin/rdsu-signal-io
+/usr/bin/rdsu-transfer

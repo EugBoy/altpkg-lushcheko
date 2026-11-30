@@ -1,0 +1,4 @@
+Read call number: 2
+Exit: 5
+read(3</tmp/.private/user/tmp.B4687tDGrJ/source>, 0x7ffc8085c140, 16384) = -1 EIO (Input/output error) (INJECTED)
+read source: Input/output error

@@ -1,0 +1,6 @@
+  159 logs/parent.txt
+  357 logs/children.txt
+  516 total
+357
+5
+4
