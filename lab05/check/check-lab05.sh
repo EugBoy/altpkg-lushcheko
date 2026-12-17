@@ -1,5 +1,6 @@
 #!/usr/bin/env bash
 set -uo pipefail
+export LC_ALL=C
 cd "$(dirname "$0")/.." || exit 1
 temp=$(mktemp -d) || exit 1
 trap 'rm -rf -- "$temp"' EXIT
