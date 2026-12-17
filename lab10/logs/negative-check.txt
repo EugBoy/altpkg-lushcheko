@@ -1,6 +1,6 @@
 PASS syntax
 PASS four-formats
-PASS two-hunks
+FAIL two-hunks
 FAIL forward
 PASS combined
 PASS reverse-patch
@@ -11,4 +11,4 @@ PASS git-am
 PASS upstream-license
 fzy-1.0-alt1.x86_64
 PASS rpm
-PASS=11 FAIL=1 SKIP=0
+PASS=10 FAIL=2 SKIP=0
