@@ -1,23 +1,35 @@
 #include <stdio.h>
+#include <stdlib.h>
 
-static int subtotal(int quantity, int price)
+static int total;
+
+static int *prepare(int quantity, int price)
 {
-    int amount = quantity * price;
-    int discount = amount / 10;
-#ifdef INCORRECT
-    return amount + discount;
-#else
-    return amount - discount;
-#endif
+    int *slot;
+
+    total = quantity * price + 12;
+    slot = &total;
+    return slot;
 }
 
-static int invoice(int quantity, int price)
+static int apply(int discount)
 {
-    return subtotal(quantity, price) + 2;
+    int *slot;
+
+    *slot = discount;
+    return total;
 }
 
-int main(void)
+static int invoice(int quantity, int price, int discount)
 {
-    printf("Total: %d\n", invoice(5, 20));
+    prepare(quantity, price);
+    return apply(discount);
+}
+
+int main(int argc, char **argv)
+{
+    int discount = (argc > 1) ? atoi(argv[1]) : 92;
+
+    printf("Total: %d\n", invoice(5, 20, discount));
     return 0;
 }

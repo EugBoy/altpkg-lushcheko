@@ -30,12 +30,29 @@ scenario() {
             diff -u "check/$name.expected" "$temp/selected" || return 1
     done
 }
+warn() { cc -O0 -g -Wall -Wextra sources/total.c -o "$temp/tb" 2>"$temp/warn" && grep -q 'is used uninitialized' "$temp/warn"; }
+before() { cc -O0 -g -Wall -Wextra sources/total.c -o "$temp/b" 2>/dev/null && "$temp/b" | grep -qx 'Total: 92'; }
+after() { cc -O0 -g -Wall -Wextra sources/total-fixed.c -o "$temp/f" 2>/dev/null && "$temp/f" | grep -qx 'Total: 20'; }
+addr() {
+    cc -O0 -g -Wall -Wextra sources/total.c -o "$temp/a" 2>/dev/null &&
+        gdb -nx -batch -x check/address.gdb "$temp/a" >"$temp/a.log" 2>&1 &&
+        awk '/^PREPARE /{p=$2} /^APPLY /{a=$2} END{exit !(p == a && p != "")}' "$temp/a.log"
+}
+frames() {
+    [[ -s "$temp/a.log" ]] &&
+        awk '/^PREPARE /{p=$2} /^APPLY /{a=$2} /^#2 /{n++} END{exit !(a == p && n >= 1)}' "$temp/a.log"
+}
 check build make -s all
 check progression sequence
 check build-id elf
 check debug-info debug
 check gdb-condition scenario condition
 check gdb-range scenario range
+check compile-warning warn
+check total-before before
+check total-after after
+check gdb-addresses addr
+check gdb-frames frames
 skip 'system debuginfo and server: separate network and package setup'
 if [[ -n ${LAB05_HASHER_WORKDIR:-} ]]; then
     check hasher-packages hsh-run --workdir="$LAB05_HASHER_WORKDIR" --builder -- rpm -q gdb gdbserver
