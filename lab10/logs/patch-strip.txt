@@ -1,0 +1,17 @@
+$ patch --dry-run -p0 < 0003-version.patch
+checking file b/ALT-NOTES
+can't find file to patch at input line 23
+Perhaps you used the wrong -p or --strip option?
+The text leading up to this was:
+--------------------------
+|diff --git a/Makefile b/Makefile
+|index 17899f5..ad3eecd 100644
+|--- a/Makefile
+|+++ b/Makefile
+--------------------------
+No file to patch.  Skipping patch.
+1 out of 1 hunk ignored
+wrong_strip_exit=1
+checking file ALT-NOTES
+checking file Makefile
+Hunk #1 succeeded at 1 with fuzz 2.

@@ -1,0 +1,22 @@
+$ grep -c "^@@" both.patch
+2
+$ patch --verbose data.txt both.patch
+Hmm...  Looks like a unified diff to me...
+The text leading up to this was:
+--------------------------
+|--- data.txt
+|+++ data.txt
+--------------------------
+patching file data.txt
+Using Plan A...
+Hunk #1 succeeded at 2.
+Hunk #2 succeeded at 31.
+done
+PASS_FORWARD
+patching file data.txt
+PASS_REVERSE
+4096642265cd5d0a23e8e59402436acc754e84d0445aaf0904a9f1f7083f6e81  data.txt
+checking file data.txt
+4096642265cd5d0a23e8e59402436acc754e84d0445aaf0904a9f1f7083f6e81  data.txt
+patching file data.txt
+PASS_BACKUP

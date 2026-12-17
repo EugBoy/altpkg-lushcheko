@@ -1,0 +1,8 @@
+patching file merged.txt
+PASS_COMBINED_TWO
+patching file merged3.txt
+PASS_COMBINED_THREE
+PASS_CANCELLED_CHANGE_ABSENT
+patching file transition.txt
+PASS_INTERDIFF
+data.txt

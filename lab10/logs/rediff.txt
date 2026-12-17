@@ -1,0 +1,7 @@
+patching file invalid.txt
+patch: **** malformed patch at line 12:  line 08 original
+
+invalid_exit=2
+patching file repaired.txt
+manual additional line
+PASS_REDIFF

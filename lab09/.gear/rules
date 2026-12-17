@@ -1,0 +1,2 @@
+spec: specs/rdsu-messages.spec
+tar: . name=rdsu-messages-1.0

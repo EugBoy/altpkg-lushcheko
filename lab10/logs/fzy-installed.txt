@@ -1,0 +1,9 @@
+alpha
+alphabet
+fzy-1.0-alt1.x86_64
+/usr/bin/fzy
+/usr/share/doc/fzy-1.0
+/usr/share/doc/fzy-1.0/ALGORITHM.md
+/usr/share/doc/fzy-1.0/LICENSE
+/usr/share/doc/fzy-1.0/README.md
+/usr/share/man/man1/fzy.1.xz

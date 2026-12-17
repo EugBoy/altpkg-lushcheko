@@ -1,0 +1,11 @@
+--- data.txt
++++ data.txt
+@@ -31,7 +31,7 @@
+ line 31 original
+ line 32 original
+ line 33 original
+-line 34 original
++line 34 second
+ line 35 original
+ line 36 original
+ line 37 original

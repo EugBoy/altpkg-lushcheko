@@ -1,0 +1,5 @@
+a.txt
+b.txt
+patching file a.txt
+PASS_A_CHANGED
+PASS_B_UNCHANGED

@@ -1,0 +1,7 @@
+error: patch failed: data.txt:2
+error: data.txt: patch does not apply
+git_apply_exit=1
+patching file README
+patching file data.txt
+Hunk #1 succeeded at 3 with fuzz 1 (offset 1 line).
+patch_exit=0

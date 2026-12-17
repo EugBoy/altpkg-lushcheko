@@ -1,0 +1,11 @@
+--- a.txt
++++ a.txt
+@@ -2,7 +2,7 @@
+ line 02 original
+ line 03 original
+ line 04 original
+-line 05 original
++line 05 alpha
+ line 06 original
+ line 07 original
+ line 08 original

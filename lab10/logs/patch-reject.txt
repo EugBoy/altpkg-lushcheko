@@ -1,0 +1,45 @@
+Hmm...  Looks like a unified diff to me...
+The text leading up to this was:
+--------------------------
+|--- data.txt
+|+++ data.txt
+--------------------------
+patching file broken.txt
+Using Plan A...
+Hunk #1 FAILED at 2.
+1 out of 1 hunk FAILED -- saving rejects to file broken.txt.rej
+Hmm...  The next patch looks like a unified diff to me...
+The text leading up to this was:
+--------------------------
+|--- data.txt
+|+++ data.txt
+--------------------------
+patching file broken.txt
+Using Plan A...
+Hunk #1 FAILED at 31.
+1 out of 1 hunk FAILED -- saving rejects to file broken.txt.rej
+done
+exit=1
+--- data.txt
++++ data.txt
+@@ -2,7 +2,7 @@
+ line 02 original
+ line 03 original
+ line 04 original
+-line 05 original
++line 05 changed
+ line 06 original
+ line 07 original
+ line 08 original
+--- data.txt
++++ data.txt
+@@ -31,7 +31,7 @@
+ line 31 original
+ line 32 original
+ line 33 original
+-line 34 original
++line 34 second
+ line 35 original
+ line 36 original
+ line 37 original
+PASS_MANUAL_REPAIR

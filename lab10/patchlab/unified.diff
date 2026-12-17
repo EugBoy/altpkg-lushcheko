@@ -1,0 +1,11 @@
+--- base.txt	2026-12-18 01:50:37.424391701 +0300
++++ one.txt	2026-12-18 01:50:37.437390844 +0300
+@@ -2,7 +2,7 @@
+ line 02 original
+ line 03 original
+ line 04 original
+-line 05 original
++line 05 changed
+ line 06 original
+ line 07 original
+ line 08 original

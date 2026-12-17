@@ -1,0 +1,20 @@
+diff --git a/README b/README
+new file mode 100644
+index 0000000..82252d1
+--- /dev/null
++++ b/README
+@@ -0,0 +1 @@
++new documentation
+diff --git a/data.txt b/data.txt
+index 328d27a..7939068 100644
+--- a/data.txt
++++ b/data.txt
+@@ -2,7 +2,7 @@ line 01 original
+ line 02 original
+ line 03 original
+ line 04 original
+-line 05 original
++line 05 changed
+ line 06 original
+ line 07 original
+ line 08 original

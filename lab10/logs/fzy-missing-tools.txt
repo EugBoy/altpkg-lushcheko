@@ -1,0 +1,1 @@
+make: *** No rule to make target 'src/fzy.o', needed by 'fzy'.  Stop.

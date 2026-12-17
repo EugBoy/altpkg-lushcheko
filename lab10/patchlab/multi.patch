@@ -1,0 +1,22 @@
+--- a.txt
++++ a.txt
+@@ -2,7 +2,7 @@
+ line 02 original
+ line 03 original
+ line 04 original
+-line 05 original
++line 05 alpha
+ line 06 original
+ line 07 original
+ line 08 original
+--- b.txt
++++ b.txt
+@@ -5,7 +5,7 @@
+ line 05 original
+ line 06 original
+ line 07 original
+-line 08 original
++line 08 beta
+ line 09 original
+ line 10 original
+ line 11 original

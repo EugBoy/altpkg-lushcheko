@@ -1,0 +1,14 @@
+PASS syntax
+PASS four-formats
+PASS two-hunks
+PASS forward
+PASS combined
+PASS reverse-patch
+PASS manual-repair
+PASS rediff
+PASS untouched-file
+PASS git-am
+PASS upstream-license
+fzy-1.0-alt1.x86_64
+PASS rpm
+PASS=12 FAIL=0 SKIP=0

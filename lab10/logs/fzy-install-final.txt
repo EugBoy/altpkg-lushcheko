@@ -1,0 +1,5 @@
+Preparing...                            ################################# [100%]
+Updating / installing...
+1: fzy-1.0-alt1                         ################################# [100%]
+<13>Dec 17 23:00:57 rpm: fzy-1.0-alt1 1797548327 installed
+Running /usr/lib/rpm/posttrans-filetriggers
