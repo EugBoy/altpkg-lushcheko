@@ -1,0 +1,25 @@
+From 810722ad601540f14f2b2b25c93e17a3225fd54f Mon Sep 17 00:00:00 2001
+From: Evgen Lushcheko <68354581+EugBoy@users.noreply.github.com>
+Date: Fri, 18 Dec 2026 01:57:37 +0300
+Subject: [PATCH] Use distribution installation prefix
+
+---
+ Makefile | 2 +-
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+
+diff --git a/Makefile b/Makefile
+index d86829c..17899f5 100644
+--- a/Makefile
++++ b/Makefile
+@@ -2,7 +2,7 @@ VERSION=1.0
+ 
+ CPPFLAGS+=-DVERSION=\"${VERSION}\" -D_GNU_SOURCE
+ CFLAGS+=-Wall -Wextra -g -std=c99 -O3 -pedantic -Ideps
+-PREFIX?=/usr/local
++PREFIX?=/usr
+ MANDIR?=$(PREFIX)/share/man
+ BINDIR?=$(PREFIX)/bin
+ DEBUGGER?=
+-- 
+2.50.1
+
