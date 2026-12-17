@@ -1,0 +1,12 @@
+--- sources/total.c	2026-12-18 01:17:25.578363846 +0300
++++ sources/total-fixed.c	2026-12-18 01:17:25.911341301 +0300
+@@ -16,7 +16,8 @@
+ {
+     int *slot;
+ 
+-    *slot = discount;
++    slot = &total;
++    *slot -= discount;
+     return total;
+ }
+ 

@@ -1,0 +1,21 @@
+Breakpoint 1 at 0x117b: file sources/total.c, line 19.
+[Thread debugging using libthread_db enabled]
+Using host libthread_db library "/lib64/libthread_db.so.1".
+
+Breakpoint 1, apply (discount=92) at sources/total.c:19
+19	    *slot = discount;
+#0  apply (discount=92) at sources/total.c:19
+#1  0x00005555555551b6 in invoice (quantity=5, price=20, discount=92) at sources/total.c:26
+#2  0x00005555555551fe in main (argc=1, argv=0x7fffffffeb68) at sources/total.c:33
+#1  0x00005555555551b6 in invoice (quantity=5, price=20, discount=92) at sources/total.c:26
+26	    return apply(discount);
+quantity = 5
+price = 20
+discount = 92
+#0  apply (discount=92) at sources/total.c:19
+19	    *slot = discount;
+discount = 92
+0x7fffffffe978:	0x0000000001000000	0x0000000000c00000
+0x7fffffffe988:	0x0000000000100000	0x0000000000c00000
+0x7fffffffe998:	0x0000000000000800	0x0000000000000800
+0x7fffffffe9a8:	0x0000000000000040	0x0000000000100000

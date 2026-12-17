@@ -1,0 +1,7 @@
+sources/total.c: In function 'apply':
+sources/total.c:19:11: warning: 'slot' is used uninitialized [-Wuninitialized]
+   19 |     *slot = discount;
+      |     ~~~~~~^~~~~~~~~~
+sources/total.c:17:10: note: 'slot' was declared here
+   17 |     int *slot;
+      |          ^~~~

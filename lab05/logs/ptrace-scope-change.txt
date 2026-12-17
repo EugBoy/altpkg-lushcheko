@@ -1,0 +1,27 @@
+=== scope before ===
+1
+=== target pid 40488 ===
+=== attach at scope 1 ===
+ptrace: Operation not permitted.
+No stack.
+The program is not being run.
+attach rc=1
+=== change scope to 0 ===
+Password: 
+scope now: 0
+=== attach at scope 0 ===
+Using host libthread_db library "/lib64/libthread_db.so.1".
+__GI___clock_nanosleep (clock_id=clock_id@entry=0, flags=flags@entry=0, req=0x7ffe14393cc0, rem=0x7ffe14393cb0) at ../sysdeps/unix/sysv/linux/clock_nanosleep.c:71
+71	  return -r;
+#0  __GI___clock_nanosleep (clock_id=clock_id@entry=0, flags=flags@entry=0, req=0x7ffe14393cc0, rem=0x7ffe14393cb0) at ../sysdeps/unix/sysv/linux/clock_nanosleep.c:71
+#1  0x00007f860531b123 in __GI___nanosleep (req=<optimized out>, rem=<optimized out>) at ../sysdeps/unix/sysv/linux/nanosleep.c:25
+[Inferior 1 (process 40488) detached]
+attach rc=0
+=== restore scope to 1 ===
+Password: 
+scope restored: 1
+=== repeated attach ===
+ptrace: Operation not permitted.
+No stack.
+The program is not being run.
+attach rc=1

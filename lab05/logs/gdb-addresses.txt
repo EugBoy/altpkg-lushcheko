@@ -1,0 +1,16 @@
+Breakpoint 1 at 0x116e: file sources/total.c, line 12.
+Breakpoint 2 at 0x117b: file sources/total.c, line 19.
+[Thread debugging using libthread_db enabled]
+Using host libthread_db library "/lib64/libthread_db.so.1".
+
+Breakpoint 1, prepare (quantity=5, price=20) at sources/total.c:12
+12	    return slot;
+PREPARE 0x7fffffffe9f8
+
+Breakpoint 2, apply (discount=92) at sources/total.c:19
+19	    *slot = discount;
+APPLY 0x7fffffffe9f8
+POINTER 0x555555558008
+#0  apply (discount=92) at sources/total.c:19
+#1  0x00005555555551b6 in invoice (quantity=5, price=20, discount=92) at sources/total.c:26
+#2  0x00005555555551fe in main (argc=1, argv=0x7fffffffeb68) at sources/total.c:33
