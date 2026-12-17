@@ -27,7 +27,7 @@ run russian-twenty-one check_output ru_RU.UTF-8 21 'Обработан 21 фай
 run russian-twenty-two check_output ru_RU.UTF-8 22 'Обработано 22 файла'
 run english-one check_output C 1 'Processed 1 file'
 run untranslated-locale check_output de_DE.UTF-8 21 'Processed 21 files'
-run shell-syntax bash -n "$0"
+run shell-syntax bash -n check/check-lab09.sh
 run translation-valid msgfmt --check -o /dev/null po/ru.po
 run no-fuzzy bash -c '! grep -E "^#,.*fuzzy" po/ru.po'
 run three-plurals grep -q 'msgstr\[2\]' po/ru.po
