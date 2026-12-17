@@ -1,0 +1,5 @@
+Preparing...                            ################################# [100%]
+Updating / installing...
+1: rdsu-messages-1.0-alt1               ################################# [100%]
+<13>Dec 17 22:54:18 rpm: rdsu-messages-1.0-alt1 1797547911 installed
+Running /usr/lib/rpm/posttrans-filetriggers

@@ -1,0 +1,6 @@
+Preparing...                            ################################# [100%]
+Updating / installing...
+1: rdsu-messages-1.0-alt1               ################################# [ 50%]
+<13>Dec 17 22:54:21 rpm: rdsu-messages-1.0-alt1 1797548020 installed
+error: rdsu-messages-1.0-alt1.x86_64: erase failed
+Running /usr/lib/rpm/posttrans-filetriggers

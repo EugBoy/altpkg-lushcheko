@@ -1,0 +1,13 @@
+Preparing...                            ################################# [100%]
+Updating / installing...
+1: gcc-common-1.4.28-alt1               ################################# [100%]
+<13>Dec 17 23:11:33 rpm: gcc-common-1.4.28-alt1 sisyphus+348678.100.1.1 1716396142 installed
+Running /usr/lib/rpm/posttrans-filetriggers
+cc -DVERSION=\"1.0\" -D_GNU_SOURCE -Wall -Wextra -g -std=c99 -O3 -pedantic -Ideps -c -o src/fzy.o src/fzy.c
+cc -DVERSION=\"1.0\" -D_GNU_SOURCE -Wall -Wextra -g -std=c99 -O3 -pedantic -Ideps -c -o src/match.o src/match.c
+cc -DVERSION=\"1.0\" -D_GNU_SOURCE -Wall -Wextra -g -std=c99 -O3 -pedantic -Ideps -c -o src/tty.o src/tty.c
+cc -DVERSION=\"1.0\" -D_GNU_SOURCE -Wall -Wextra -g -std=c99 -O3 -pedantic -Ideps -c -o src/choices.o src/choices.c
+cc -DVERSION=\"1.0\" -D_GNU_SOURCE -Wall -Wextra -g -std=c99 -O3 -pedantic -Ideps -c -o src/options.o src/options.c
+cc -DVERSION=\"1.0\" -D_GNU_SOURCE -Wall -Wextra -g -std=c99 -O3 -pedantic -Ideps -c -o src/tty_interface.o src/tty_interface.c
+cc -Wall -Wextra -g -std=c99 -O3 -pedantic -Ideps  -o fzy src/fzy.o src/match.o src/tty.o src/choices.o src/options.o src/tty_interface.o -lpthread
+./fzy 1.0 © 2014-2018 John Hawthorn

@@ -1,0 +1,5 @@
+glibc-locales-2.38.0.223.f053ff-alt1.p11.1.x86_64
+gettext-0.21-alt2.x86_64
+gettext-tools-0.21-alt2.x86_64
+gcc-13-alt1.x86_64
+make-4.4.0-alt2.x86_64

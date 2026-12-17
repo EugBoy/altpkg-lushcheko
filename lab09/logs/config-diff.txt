@@ -1,0 +1,11 @@
+--- stages/config-off.h	2026-12-18 01:49:28.016882421 +0300
++++ stages/config-on.h	2026-12-18 01:49:24.322125879 +0300
+@@ -2,7 +2,7 @@
+ /* config.h.in.  Generated from configure.ac by autoheader.  */
+ 
+ /* Enable extra output */
+-/* #undef ENABLE_EXTRA */
++#define ENABLE_EXTRA 1
+ 
+ /* Define to 1 if translation of program messages to the user's native
+    language is requested. */

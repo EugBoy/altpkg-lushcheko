@@ -1,0 +1,6 @@
+xgettext --from-code=UTF-8 --keyword=_ --add-comments=TRANSLATORS -o messages.pot messages.c
+msgmerge -U ru.po messages.pot
+. done.
+touch ru.po
+mkdir -p locale/ru/LC_MESSAGES/
+msgfmt --check -o locale/ru/LC_MESSAGES/rdsu-messages.mo ru.po

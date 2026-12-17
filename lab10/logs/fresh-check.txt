@@ -1,0 +1,15 @@
+c283749 ЛР9–10: проверка из клона
+lab10
+PASS syntax
+PASS four-formats
+PASS two-hunks
+PASS forward
+PASS combined
+PASS reverse-patch
+PASS manual-repair
+PASS rediff
+PASS untouched-file
+PASS git-am
+PASS upstream-license
+SKIP rpm
+PASS=11 FAIL=0 SKIP=1

@@ -1,0 +1,20 @@
+c283749 ЛР9–10: проверка из клона
+lab09
+PASS russian-one
+PASS russian-two
+PASS russian-five
+PASS russian-eleven
+PASS russian-twenty-one
+PASS russian-twenty-two
+PASS english-one
+PASS untranslated-locale
+PASS shell-syntax
+PASS translation-valid
+PASS no-fuzzy
+PASS three-plurals
+PASS domain
+PASS autotools
+PASS optional-feature
+PASS package-languages
+SKIP rpm (packages not provided)
+PASS=16 FAIL=0 SKIP=1

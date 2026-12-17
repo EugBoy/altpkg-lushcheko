@@ -1,0 +1,21 @@
+PASS russian-one
+PASS russian-two
+PASS russian-five
+PASS russian-eleven
+PASS russian-twenty-one
+PASS russian-twenty-two
+PASS english-one
+PASS untranslated-locale
+PASS shell-syntax
+PASS translation-valid
+PASS no-fuzzy
+PASS three-plurals
+PASS domain
+PASS autotools
+PASS optional-feature
+PASS package-languages
+rdsu-messages-1.0-alt1.x86_64
+PASS rpm-off
+rdsu-messages-1.0-alt1.x86_64
+PASS rpm-on
+PASS=18 FAIL=0 SKIP=0

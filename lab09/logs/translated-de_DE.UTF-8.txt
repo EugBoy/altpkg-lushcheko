@@ -1,0 +1,5 @@
+Welcome to the laboratory
+This message will be removed
+Processed 1 files
+Processed 2 files
+Processed 3 files

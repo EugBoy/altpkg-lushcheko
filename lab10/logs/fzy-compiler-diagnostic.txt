@@ -1,4 +1,9 @@
-cp src/config.def.h config.h
-make: missing-compiler: No such file or directory
+$ rpm -e gcc-common
+<13>Dec 17 23:09:38 rpm: gcc-common-1.4.28-alt1 sisyphus+348678.100.1.1 1716396142 removed
+$ make (before installing gcc-common)
+cc -DVERSION=\"1.0\" -D_GNU_SOURCE -Wall -Wextra -g -std=c99 -O3 -pedantic -Ideps -c -o src/fzy.o src/fzy.c
+make: cc: No such file or directory
 make: *** [Makefile:35: src/fzy.o] Error 127
-missing-compiler -DVERSION=\"1.0\" -D_GNU_SOURCE -Wall -Wextra -g -std=c99 -O3 -pedantic -Ideps -c -o src/fzy.o src/fzy.c
+exit=2
+$ rpm -qf /usr/bin/cc (host repository tool provider)
+gcc-common-1.4.28-alt1.x86_64

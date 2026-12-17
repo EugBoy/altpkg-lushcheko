@@ -1,0 +1,20 @@
+make  all-recursive
+make[1]: Entering directory '/home/user/rdsu/lab09-work'
+Making all in src
+make[2]: Entering directory '/home/user/rdsu/lab09-work/src'
+gcc -DHAVE_CONFIG_H -I. -I..  -I.. -DLOCALEDIR='"/usr/share/locale"'   -g -O2 -MT messages.o -MD -MP -MF .deps/messages.Tpo -c -o messages.o messages.c
+mv -f .deps/messages.Tpo .deps/messages.Po
+gcc  -g -O2   -o rdsu-messages messages.o  
+make[2]: Leaving directory '/home/user/rdsu/lab09-work/src'
+Making all in po
+make[2]: Entering directory '/home/user/rdsu/lab09-work/po'
+test ! -f ./rdsu-messages.pot || \
+  test -z "ru.gmo" || make ru.gmo
+make[3]: Entering directory '/home/user/rdsu/lab09-work/po'
+rm -f ru.gmo && /bin/msgmerge --for-msgfmt -o ru.1po ru.po rdsu-messages.pot && /bin/msgfmt -c --statistics --verbose -o ru.gmo ru.1po && rm -f ru.1po
+make[3]: Leaving directory '/home/user/rdsu/lab09-work/po'
+touch ./stamp-po
+make[2]: Leaving directory '/home/user/rdsu/lab09-work/po'
+make[2]: Entering directory '/home/user/rdsu/lab09-work'
+make[2]: Leaving directory '/home/user/rdsu/lab09-work'
+make[1]: Leaving directory '/home/user/rdsu/lab09-work'

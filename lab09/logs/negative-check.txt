@@ -1,0 +1,28 @@
+/tmp/.private/user/tmp.3FwmrMHvF3/expected /tmp/.private/user/tmp.3FwmrMHvF3/actual differ: char 1, line 1
+FAIL russian-one
+/tmp/.private/user/tmp.3FwmrMHvF3/expected /tmp/.private/user/tmp.3FwmrMHvF3/actual differ: char 1, line 1
+FAIL russian-two
+/tmp/.private/user/tmp.3FwmrMHvF3/expected /tmp/.private/user/tmp.3FwmrMHvF3/actual differ: char 1, line 1
+FAIL russian-five
+/tmp/.private/user/tmp.3FwmrMHvF3/expected /tmp/.private/user/tmp.3FwmrMHvF3/actual differ: char 1, line 1
+FAIL russian-eleven
+/tmp/.private/user/tmp.3FwmrMHvF3/expected /tmp/.private/user/tmp.3FwmrMHvF3/actual differ: char 1, line 1
+FAIL russian-twenty-one
+/tmp/.private/user/tmp.3FwmrMHvF3/expected /tmp/.private/user/tmp.3FwmrMHvF3/actual differ: char 1, line 1
+FAIL russian-twenty-two
+PASS english-one
+PASS untranslated-locale
+PASS shell-syntax
+PASS translation-valid
+#, fuzzy
+FAIL no-fuzzy
+PASS three-plurals
+PASS domain
+PASS autotools
+PASS optional-feature
+PASS package-languages
+rdsu-messages-1.0-alt1.x86_64
+PASS rpm-off
+rdsu-messages-1.0-alt1.x86_64
+PASS rpm-on
+PASS=11 FAIL=7 SKIP=0

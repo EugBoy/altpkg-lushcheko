@@ -1,0 +1,4 @@
+origin	https://github.com/EugBoy/altpkg-lushcheko (fetch)
+origin	https://github.com/EugBoy/altpkg-lushcheko (push)
+350d6e6 ЛР9 и ЛР10
+lab10
