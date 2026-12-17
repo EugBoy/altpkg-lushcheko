@@ -3,7 +3,7 @@ set -u
 cd "$(dirname "$0")/.."
 pass=0 fail=0 skip=0
 run() { label=$1; shift; if "$@"; then echo "PASS $label"; ((pass+=1)); else echo "FAIL $label"; ((fail+=1)); fi; }
-run syntax bash -n "$0"
+run syntax bash -n check/check-lab10.sh
 run four-formats bash -c 'for f in normal ed context unified; do test -s patchlab/$f.diff || exit 1; done'
 run two-hunks bash -c '[[ $(grep -c "^@@" patchlab/both.patch) == 2 ]]'
 run forward cmp patchlab/exact.txt patchlab/two.txt
