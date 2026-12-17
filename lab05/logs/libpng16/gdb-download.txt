@@ -1,0 +1,23 @@
+Breakpoint 1 at 0x1040
+Downloading separate debug info for /lib64/ld-linux-x86-64.so.2...
+Missing separate debuginfo for /lib64/ld-linux-x86-64.so.2.
+Try to install the hash file /usr/lib/debug/.build-id/62/429d699c6000d36d1a89b6a7def69e8ce8144a.debug
+Downloading separate debug info for system-supplied DSO at 0x7ffff7fc7000...
+Downloading separate debug info for /lib64/libpng16.so.16...
+Downloading separate debug info for /lib64/libc.so.6...
+Missing separate debuginfo for /lib64/libc.so.6.
+Try to install the hash file /usr/lib/debug/.build-id/16/9e9c77efa2e23950e429aa9b36a179832d8ae6.debug
+[Thread debugging using libthread_db enabled]
+Using host libthread_db library "/lib64/libthread_db.so.1".
+Downloading separate debug info for /lib64/libz.so.1...
+Missing separate debuginfo for /lib64/libz.so.1.
+Try to install the hash file /usr/lib/debug/.build-id/ed/2c5efb5863b7328819826b6c1aeba3491847c7.debug
+Downloading separate debug info for /lib64/libm.so.6...
+Missing separate debuginfo for /lib64/libm.so.6.
+Try to install the hash file /usr/lib/debug/.build-id/fa/4de248daa85617c4b4b9fbf7658aa2f752c221.debug
+Downloading source file /usr/src/debug/libpng16-1.6.56/png.c...
+
+Breakpoint 1, png_access_version_number () at /usr/src/debug/libpng16-1.6.56/png.c:994
+warning: 994	/usr/src/debug/libpng16-1.6.56/png.c: No such file or directory
+#0  png_access_version_number () at /usr/src/debug/libpng16-1.6.56/png.c:994
+#1  0x0000555555555152 in main () at png-version.c:6

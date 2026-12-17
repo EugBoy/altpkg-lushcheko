@@ -1,0 +1,26 @@
+Breakpoint 1 at 0x1040
+Missing separate debuginfo for /lib64/ld-linux-x86-64.so.2.
+Try to install the hash file /home/user/rdsu/packages/lab05/libpng-experiment/symbols/usr/lib/debug/.build-id/62/429d699c6000d36d1a89b6a7def69e8ce8144a.debug
+Missing separate debuginfo for /lib64/libc.so.6.
+Try to install the hash file /home/user/rdsu/packages/lab05/libpng-experiment/symbols/usr/lib/debug/.build-id/16/9e9c77efa2e23950e429aa9b36a179832d8ae6.debug
+[Thread debugging using libthread_db enabled]
+Using host libthread_db library "/lib64/libthread_db.so.1".
+Missing separate debuginfo for /lib64/libz.so.1.
+Try to install the hash file /home/user/rdsu/packages/lab05/libpng-experiment/symbols/usr/lib/debug/.build-id/ed/2c5efb5863b7328819826b6c1aeba3491847c7.debug
+Missing separate debuginfo for /lib64/libm.so.6.
+Try to install the hash file /home/user/rdsu/packages/lab05/libpng-experiment/symbols/usr/lib/debug/.build-id/fa/4de248daa85617c4b4b9fbf7658aa2f752c221.debug
+
+Breakpoint 1, png_access_version_number () at /usr/src/debug/libpng16-1.6.56/png.c:994
+994	   return (png_uint_32)PNG_LIBPNG_VER;
+#0  png_access_version_number () at /usr/src/debug/libpng16-1.6.56/png.c:994
+#1  0x0000555555555152 in main () at png-version.c:6
+989	/* This function was added to libpng-1.0.7 */
+990	png_uint_32 PNGAPI
+991	png_access_version_number(void)
+992	{
+993	   /* Version of *.c files used when building libpng */
+994	   return (png_uint_32)PNG_LIBPNG_VER;
+995	}
+996
+997	#if defined(PNG_READ_SUPPORTED) || defined(PNG_WRITE_SUPPORTED)
+998	/* Ensure that png_ptr->zstream.msg holds some appropriate error message string.
