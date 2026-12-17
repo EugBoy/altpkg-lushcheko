@@ -1,0 +1,58 @@
+Приёмка из свежего клона репозитория, ветка dev, коммит 3642146
+
+=== штатный запуск ===
+PASS build
+PASS progression
+PASS build-id
+PASS debug-info
+PASS gdb-condition
+PASS gdb-range
+PASS compile-warning
+PASS total-before
+PASS total-after
+PASS gdb-addresses
+PASS gdb-frames
+SKIP system debuginfo and server: separate network and package setup
+SKIP hasher: LAB05_HASHER_WORKDIR is unset
+SKIP remote and attach: separate target configuration
+PASS=11 FAIL=0 SKIP=3
+
+=== отрицательный опыт: в эталон range.expected добавлена строка broken ===
+PASS build
+PASS progression
+PASS build-id
+PASS debug-info
+PASS gdb-condition
+--- check/range.expected	2026-12-18 01:27:25.180091513 +0300
++++ /tmp/.private/user/tmp.uYS6ohoNcc/selected	2026-12-18 01:27:26.423020322 +0300
+@@ -1,3 +1,2 @@
+ CHECK index=2 current=5
+ CHECK index=3 current=8
+-broken
+FAIL gdb-range
+PASS compile-warning
+PASS total-before
+PASS total-after
+PASS gdb-addresses
+PASS gdb-frames
+SKIP system debuginfo and server: separate network and package setup
+SKIP hasher: LAB05_HASHER_WORKDIR is unset
+SKIP remote and attach: separate target configuration
+PASS=10 FAIL=1 SKIP=3
+
+=== после восстановления эталона ===
+PASS build
+PASS progression
+PASS build-id
+PASS debug-info
+PASS gdb-condition
+PASS gdb-range
+PASS compile-warning
+PASS total-before
+PASS total-after
+PASS gdb-addresses
+PASS gdb-frames
+SKIP system debuginfo and server: separate network and package setup
+SKIP hasher: LAB05_HASHER_WORKDIR is unset
+SKIP remote and attach: separate target configuration
+PASS=11 FAIL=0 SKIP=3
